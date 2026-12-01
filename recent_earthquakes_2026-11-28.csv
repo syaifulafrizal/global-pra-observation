@@ -1,0 +1,11 @@
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-11-28 21:14:25.196,2.7907,126.6526,31.172,5.1,"191 km NW of Tobelo, Indonesia",earthquake,
+2026-11-28 21:12:46.768,2.8818,126.934,35.716,5.0,"174 km NW of Tobelo, Indonesia",earthquake,
+2026-11-28 21:03:26.866,2.8645,126.9632,33.526,5.2,"171 km NW of Tobelo, Indonesia",earthquake,
+2026-11-28 20:13:33.040,59.632,-129.1415,10.0,5.1,"53 km SSW of Watson Lake, Canada",earthquake,
+2026-11-28 17:38:14.430,-36.0716,178.3801,10.0,5.2,"169 km N of Hicks Bay, New Zealand",earthquake,
+2026-11-28 17:30:29.730,33.85717,-118.45983,12.82,5.01,"5 km SW of Manhattan Beach, CA",earthquake,
+2026-11-28 17:10:04.081,-35.8894,178.3801,10.0,5.5,"189 km N of Hicks Bay, New Zealand",earthquake,
+2026-11-28 13:15:07.475,53.7048,157.9928,191.0,6.7,"62 km NNW of Yelizovo, Russia",earthquake,
+2026-11-28 02:25:05.520,-24.299,-67.2363,174.617,5.2,"93 km W of San Antonio de los Cobres, Argentina",earthquake,
+2026-11-28 01:17:42.722,22.2546,101.7463,10.0,5.1,"73 km NNW of Phôngsali, Laos",earthquake,
