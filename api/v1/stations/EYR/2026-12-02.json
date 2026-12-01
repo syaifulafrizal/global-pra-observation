@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "EYR",
+  "observation_date": "2026-12-02",
+  "metadata": {
+    "name": "Eyrewell",
+    "country": "New Zealand",
+    "latitude": -43.408,
+    "longitude": 172.349,
+    "timezone": "Pacific/Auckland"
+  },
+  "observation": {
+    "date": "2026-12-02",
+    "station": "EYR",
+    "timestamps": [
+      "2026-12-01T07:29:59",
+      "2026-12-01T08:29:59",
+      "2026-12-01T09:29:59",
+      "2026-12-01T10:29:59",
+      "2026-12-01T11:29:59",
+      "2026-12-01T12:29:59",
+      "2026-12-01T13:29:59",
+      "2026-12-01T14:29:59"
+    ],
+    "P": [
+      0.635602746567963,
+      0.9156878297050839,
+      1.9147906501634746,
+      1.8669767682184901,
+      1.7739953120438472,
+      2.4663350255012517,
+      1.8232043151508295,
+      3.8500948385051714
+    ],
+    "nZ": [
+      9.877468365007213e-05,
+      9.418278365941164e-05,
+      0.00027772666678367114,
+      0.0001947602388646552,
+      0.00030259198767784137,
+      0.0004757560851001862,
+      0.00029015241670778114,
+      0.0010494569922053325
+    ],
+    "nG": [
+      0.00015540317310367452,
+      0.000102854685411452,
+      0.00014504283628080194,
+      0.00010431851224935148,
+      0.0001705709060353832,
+      0.00019290002379279139,
+      0.00015914421345792915,
+      0.000272579517187372
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 4.839492903640188,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 52,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 6,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "partial",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 1,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}

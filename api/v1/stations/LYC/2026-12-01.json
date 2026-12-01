@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "LYC",
+  "observation_date": "2026-12-01",
+  "metadata": {
+    "name": "Lyon",
+    "country": "France",
+    "latitude": 45.759,
+    "longitude": 4.829,
+    "timezone": "Europe/Paris"
+  },
+  "observation": {
+    "date": "2026-12-01",
+    "station": "LYC",
+    "timestamps": [
+      "2026-11-30T19:29:59",
+      "2026-11-30T20:29:59",
+      "2026-11-30T21:29:59",
+      "2026-11-30T22:29:59",
+      "2026-11-30T23:29:59",
+      "2026-12-01T00:29:59",
+      "2026-12-01T01:29:59",
+      "2026-12-01T02:29:59"
+    ],
+    "P": [
+      0.10299125601456222,
+      0.8743433795165798,
+      1.4941189883997759,
+      6.5878346641158485,
+      6.5513851358447335,
+      1.0697134124917038,
+      0.527605331931737,
+      0.9434129413353488
+    ],
+    "nZ": [
+      3.314562304081838e-05,
+      3.4430508708747145e-05,
+      2.6659440347571144e-05,
+      0.00027805964421106924,
+      0.0004946528053743159,
+      3.551352141559611e-05,
+      1.8645737791030044e-05,
+      1.989828553887255e-05
+    ],
+    "nG": [
+      0.00032182948653555434,
+      3.937870351095196e-05,
+      1.784291649765044e-05,
+      4.2208048378273555e-05,
+      7.550354545146665e-05,
+      3.3199098937045004e-05,
+      3.534031341715568e-05,
+      2.1091808970425643e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 7.809676428261993,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 72,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 8,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}

@@ -1,1 +1,4 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-11-27 04:44:36.196,-44.568,-79.7614,10.0,5.0,"Off the coast of Aisen, Chile",earthquake,
+2026-11-27 02:13:21.018,-14.6253,167.8571,8.982,5.0,"89 km SSE of Sola, Vanuatu",earthquake,
+2026-11-27 00:07:00.857,-9.5793,161.2358,74.064,5.1,"107 km SSE of Auki, Solomon Islands",earthquake,

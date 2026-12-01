@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "station": "NGK",
-  "observation_date": "2026-11-26",
+  "observation_date": "2026-12-01",
   "metadata": {
     "name": "Niemegk",
     "country": "Germany",
@@ -10,27 +10,27 @@
     "timezone": "Europe/Berlin"
   },
   "observation": {
-    "date": "2026-11-26",
+    "date": "2026-12-01",
     "station": "NGK",
     "timestamps": [
-      "2026-11-26T00:29:59",
-      "2026-11-26T01:29:59",
-      "2026-11-26T02:29:59"
+      "2026-12-01T00:29:59",
+      "2026-12-01T01:29:59",
+      "2026-12-01T02:29:59"
     ],
     "P": [
-      0.6686657290349544,
-      0.7189426233589452,
-      0.874605903855559
+      0.6915609328661471,
+      1.2822378335583984,
+      0.7885098404119973
     ],
     "nZ": [
-      0.00010587180889146186,
-      8.72728177714922e-05,
-      9.930239657705557e-05
+      8.176309334878905e-05,
+      0.00010118286180444844,
+      0.0001063859054425649
     ],
     "nG": [
-      0.00015833293721252974,
-      0.0001213905184307311,
-      0.00011353959096239458
+      0.0001182297747935603,
+      7.891114983220478e-05,
+      0.00013492020009157798
     ],
     "isAnomalous": [
       false,
@@ -42,15 +42,15 @@
       true,
       true
     ],
-    "threshold": 1.7296785349762984,
+    "threshold": 1.6473444027441047,
     "nAnomHours": 0,
     "is_anomalous": false,
     "analysis_version": 3,
     "threshold_method": "k_sigma",
-    "baseline_samples": 39,
+    "baseline_samples": 27,
     "baseline_source": "historical_and_current",
     "baseline_window_days": 14,
-    "baseline_historical_nights": 12,
+    "baseline_historical_nights": 8,
     "baseline_includes_observation": true,
     "quiet_policy": "assume_quiet_when_symh_unavailable",
     "nz_guard_method": "fixed_power",
