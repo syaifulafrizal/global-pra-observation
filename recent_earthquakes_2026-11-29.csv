@@ -2,6 +2,7 @@ time,latitude,longitude,depth,magnitude,place,type,id
 2026-11-29 21:48:19.702,-7.6218,-13.5129,10.0,5.0,"104 km ENE of Georgetown, Saint Helena",earthquake,
 2026-11-29 20:29:07.811,-12.8423,166.345,10.0,5.2,"173 km NW of Sola, Vanuatu",earthquake,
 2026-11-29 07:34:59.746,8.2395,-39.5199,10.0,5.3,central Mid-Atlantic Ridge,earthquake,
+2026-11-29 06:51:55.548,-44.9304,34.9668,10.0,5.3,Prince Edward Islands region,earthquake,
 2026-11-29 04:17:11.625,26.3381,127.3433,38.294,5.0,"36 km WNW of Naha, Japan",earthquake,
 2026-11-29 04:14:10.013,-16.7684,167.1811,10.0,5.1,"78 km SSW of Lakatoro, Vanuatu",earthquake,
 2026-11-29 02:27:59.301,-35.9585,178.4101,10.0,5.1,"182 km N of Hicks Bay, New Zealand",earthquake,

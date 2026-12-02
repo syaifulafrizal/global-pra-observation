@@ -12,7 +12,6 @@ time,latitude,longitude,depth,magnitude,place,type,id
 2026-11-30 05:18:25.936,51.7009,177.2714,10.0,5.0,"Rat Islands, Aleutian Islands, Alaska",earthquake,
 2026-11-30 03:35:07.213,51.7667,177.0082,10.0,5.6,"287 km ESE of Attu Station, Alaska",earthquake,
 2026-11-30 03:18:11.468,51.5397,176.7658,19.348,5.4,"284 km ESE of Attu Station, Alaska",earthquake,
-2026-11-30 03:16:45.696,51.856,177.404,9.3,5.1,"Rat Islands, Aleutian Islands, Alaska",earthquake,
 2026-11-30 03:12:50.907,51.9239,177.1265,10.0,6.0,"287 km ESE of Attu Station, Alaska",earthquake,
 2026-11-30 03:07:41.480,51.7693,177.1494,10.0,7.4,"295 km ESE of Attu Station, Alaska",earthquake,
 2026-11-30 02:48:30.339,35.598,76.535,37.861,5.1,"78 km NNW of Thang, India",earthquake,

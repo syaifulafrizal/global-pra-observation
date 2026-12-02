@@ -1,1 +1,7 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-02 13:17:48.163,-0.6007,99.9295,111.281,5.0,"21 km W of Pariaman, Indonesia",earthquake,
+2026-12-02 11:07:30.222,50.3578,156.4191,72.111,5.2,"40 km SSE of Severo-Kuril’sk, Russia",earthquake,
+2026-12-02 10:01:41.758,45.3331,150.7488,35.0,5.1,"225 km E of Kuril’sk, Russia",earthquake,
+2026-12-02 06:28:36.720,51.0404,179.8062,10.0,5.1,"264 km WSW of Adak, Alaska",earthquake,
+2026-12-02 06:02:43.034,-18.8952,169.3106,243.217,5.3,"71 km N of Isangel, Vanuatu",earthquake,
+2026-12-02 02:57:25.806,59.243,-152.47,69.7,5.2,"33 km WSW of Nanwalek, Alaska",earthquake,
