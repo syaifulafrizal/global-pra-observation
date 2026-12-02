@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "station": "HON",
+  "observation_date": "2026-12-02",
+  "metadata": {
+    "name": "Honolulu",
+    "country": "USA",
+    "latitude": 21.316,
+    "longitude": -158.003,
+    "timezone": "Pacific/Honolulu"
+  },
+  "observation": {
+    "date": "2026-12-02",
+    "station": "HON",
+    "timestamps": [
+      "2026-12-02T06:29:59",
+      "2026-12-02T07:29:59",
+      "2026-12-02T08:29:59",
+      "2026-12-02T09:29:59",
+      "2026-12-02T10:29:59",
+      "2026-12-02T11:29:59",
+      "2026-12-02T12:29:59"
+    ],
+    "P": [
+      0.5561997006997769,
+      0.38334075011816965,
+      0.3775068275264846,
+      0.43242776435001695,
+      0.33890549437050754,
+      0.3886093064075315,
+      0.12086238540539614
+    ],
+    "nZ": [
+      1.3126043521829293e-05,
+      1.1507483713535494e-05,
+      8.427657392979177e-06,
+      8.180679943186415e-06,
+      1.0169255301612438e-05,
+      8.535466121230845e-06,
+      1.0163229809584881e-05
+    ],
+    "nG": [
+      2.3599515615191625e-05,
+      3.001894192044067e-05,
+      2.2324516481461306e-05,
+      1.89180265875916e-05,
+      3.000616829922187e-05,
+      2.196413204855102e-05,
+      8.40892704168912e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 0.9223108687712525,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 71,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 8,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "partial",
+      "expected_hours": 8,
+      "valid_hours": 7,
+      "invalid_samples": 3590,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 7
+    }
+  }
+}
