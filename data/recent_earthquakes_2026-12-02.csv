@@ -1,4 +1,10 @@
 time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-02 20:07:10.219,2.9808,126.8108,10.0,5.4,"192 km NW of Tobelo, Indonesia",earthquake,
+2026-12-02 19:05:44.330,-22.7181,-175.6087,35.0,5.1,"166 km SSW of ‘Ohonua, Tonga",earthquake,
+2026-12-02 18:20:21.809,-32.2998,-13.9397,10.0,5.1,southern Mid-Atlantic Ridge,earthquake,
+2026-12-02 17:45:12.082,8.6766,-77.7057,10.0,5.0,"30 km S of Mulatupo, Panama",earthquake,
+2026-12-02 16:51:04.571,-36.3028,-97.5884,10.0,5.1,West Chile Rise,earthquake,
+2026-12-02 15:59:37.071,2.9102,127.0155,35.0,5.2,"171 km NW of Tobelo, Indonesia",earthquake,
 2026-12-02 13:17:48.163,-0.6007,99.9295,111.281,5.0,"21 km W of Pariaman, Indonesia",earthquake,
 2026-12-02 11:07:30.222,50.3578,156.4191,72.111,5.2,"40 km SSE of Severo-Kuril’sk, Russia",earthquake,
 2026-12-02 10:01:41.758,45.3331,150.7488,35.0,5.1,"225 km E of Kuril’sk, Russia",earthquake,

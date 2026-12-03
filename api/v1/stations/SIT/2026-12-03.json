@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "SIT",
+  "observation_date": "2026-12-03",
+  "metadata": {
+    "name": "Sitka",
+    "country": "USA",
+    "latitude": 57.058,
+    "longitude": -135.331,
+    "timezone": "America/Anchorage"
+  },
+  "observation": {
+    "date": "2026-12-03",
+    "station": "SIT",
+    "timestamps": [
+      "2026-12-03T05:29:59",
+      "2026-12-03T06:29:59",
+      "2026-12-03T07:29:59",
+      "2026-12-03T08:29:59",
+      "2026-12-03T09:29:59",
+      "2026-12-03T10:29:59",
+      "2026-12-03T11:29:59",
+      "2026-12-03T12:29:59"
+    ],
+    "P": [
+      0.4934929166779202,
+      0.5154629639812265,
+      0.17739353768384,
+      0.3846839910013282,
+      0.7893196221267061,
+      0.8456828622778717,
+      0.889015007459758,
+      1.4382144366888008
+    ],
+    "nZ": [
+      9.828875816977538e-06,
+      1.2113778748112525e-05,
+      1.2386372231703907e-05,
+      7.738741194728214e-06,
+      2.8881957892586374e-05,
+      1.2563585669389635e-05,
+      1.5532773735704027e-05,
+      1.6183278511719354e-05
+    ],
+    "nG": [
+      1.9916954194891487e-05,
+      2.350077424486644e-05,
+      6.982425850134148e-05,
+      2.011713867942452e-05,
+      3.659095388350814e-05,
+      1.4856143159327181e-05,
+      1.7471891481435008e-05,
+      1.1252340470853633e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 5.00437558464715,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 72,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 8,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}
