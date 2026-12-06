@@ -1,1 +1,6 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-04 22:15:57.515,-21.8333,-179.6413,571.0,6.4,Fiji region,earthquake,
+2026-12-04 18:30:30.971,-43.8307,41.571,10.0,5.0,Prince Edward Islands region,earthquake,
+2026-12-04 12:47:24.141,-10.5212,164.7775,10.0,5.3,"113 km WNW of Lata, Solomon Islands",earthquake,
+2026-12-04 11:07:07.348,-54.2123,144.0112,10.0,5.1,west of Macquarie Island,earthquake,
+2026-12-04 03:23:21.690,52.7821,-166.6302,17.493,5.4,"121 km S of Unalaska, Alaska",earthquake,
