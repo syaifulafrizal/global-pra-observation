@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "LRM",
+  "observation_date": "2026-12-07",
+  "metadata": {
+    "name": "L'Aquila",
+    "country": "Italy",
+    "latitude": 42.383,
+    "longitude": 13.317,
+    "timezone": "Europe/Rome"
+  },
+  "observation": {
+    "date": "2026-12-07",
+    "station": "LRM",
+    "timestamps": [
+      "2026-12-06T19:29:59",
+      "2026-12-06T20:29:59",
+      "2026-12-06T21:29:59",
+      "2026-12-06T22:29:59",
+      "2026-12-06T23:29:59",
+      "2026-12-07T00:29:59",
+      "2026-12-07T01:29:59",
+      "2026-12-07T02:29:59"
+    ],
+    "P": [
+      0.6225482411190594,
+      0.7839989592942335,
+      0.8800237347957306,
+      1.6701020481037832,
+      1.97452070521864,
+      2.35551841286872,
+      1.3758822964317727,
+      2.034601601813813
+    ],
+    "nZ": [
+      3.165756110620583e-05,
+      3.969202089392917e-05,
+      0.00010171830781235421,
+      8.862614317362907e-05,
+      0.0001371844182432921,
+      0.00019240942693691426,
+      0.00018112238934160603,
+      0.00011406833986386792
+    ],
+    "nG": [
+      5.0851579066868605e-05,
+      5.0627644875524415e-05,
+      0.0001155858686424689,
+      5.306630410653905e-05,
+      6.947732575339167e-05,
+      8.168453529623832e-05,
+      0.00013164090403033072,
+      5.606421412534912e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 5.044435229750971,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 64,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 7,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}

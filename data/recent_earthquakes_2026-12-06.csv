@@ -1,4 +1,6 @@
 time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-06 18:31:24.661,2.1259,-99.14,10.0,5.0,west of the Galapagos Islands,earthquake,
+2026-12-06 17:33:57.347,-10.3308,122.7149,55.58,5.2,"57 km NW of Baa, Indonesia",earthquake,
 2026-12-06 12:47:38.883,-22.0207,170.2432,10.0,5.2,"249 km ESE of Tadine, New Caledonia",earthquake,
 2026-12-06 12:21:33.670,-9.8918,154.1799,10.0,5.6,D'Entrecasteaux Islands region,earthquake,
 2026-12-06 06:03:19.431,-6.1264,113.084,588.668,5.6,"108 km NNE of Bangkalan, Indonesia",earthquake,

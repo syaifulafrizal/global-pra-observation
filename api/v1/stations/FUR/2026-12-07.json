@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "station": "FUR",
+  "observation_date": "2026-12-07",
+  "metadata": {
+    "name": "F\u00fcrstenfeldbruck",
+    "country": "Germany",
+    "latitude": 48.167,
+    "longitude": 11.275,
+    "timezone": "Europe/Berlin"
+  },
+  "observation": {
+    "date": "2026-12-07",
+    "station": "FUR",
+    "timestamps": [
+      "2026-12-06T19:29:59",
+      "2026-12-06T20:29:59",
+      "2026-12-06T21:29:59",
+      "2026-12-06T22:29:59",
+      "2026-12-06T23:29:59",
+      "2026-12-07T00:29:59",
+      "2026-12-07T01:29:59"
+    ],
+    "P": [
+      2.0555604549920994,
+      0.591378601852746,
+      0.731278881946283,
+      1.3280081038465772,
+      1.3248702193654,
+      1.3906223154247626,
+      0.41108622507899256
+    ],
+    "nZ": [
+      3.076198991601824e-05,
+      2.00754730961133e-05,
+      1.9852601944219258e-05,
+      2.3770033405686618e-05,
+      2.6613851411819252e-05,
+      2.039763433087555e-05,
+      2.0998864957137847e-05
+    ],
+    "nG": [
+      1.4965256721742331e-05,
+      3.3946904797059456e-05,
+      2.714778511227069e-05,
+      1.7899012315389254e-05,
+      2.008789315572889e-05,
+      1.466799008230005e-05,
+      5.108141230736397e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 4.491120986764082,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 60,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 7,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "partial",
+      "expected_hours": 8,
+      "valid_hours": 7,
+      "invalid_samples": 300,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 7
+    }
+  }
+}
