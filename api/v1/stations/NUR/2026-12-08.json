@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "NUR",
+  "observation_date": "2026-12-08",
+  "metadata": {
+    "name": "Nurmij\u00e4rvi",
+    "country": "Finland",
+    "latitude": 60.508,
+    "longitude": 24.655,
+    "timezone": "Europe/Helsinki"
+  },
+  "observation": {
+    "date": "2026-12-08",
+    "station": "NUR",
+    "timestamps": [
+      "2026-12-07T18:29:59",
+      "2026-12-07T19:29:59",
+      "2026-12-07T20:29:59",
+      "2026-12-07T21:29:59",
+      "2026-12-07T22:29:59",
+      "2026-12-07T23:29:59",
+      "2026-12-08T00:29:59",
+      "2026-12-08T01:29:59"
+    ],
+    "P": [
+      0.7795676710354917,
+      0.060184963202187546,
+      0.4060344688963192,
+      0.550614032118079,
+      1.140829826772841,
+      1.4571223262924997,
+      2.3997192902503066,
+      0.33013094897195966
+    ],
+    "nZ": [
+      0.00017533185702956137,
+      4.979049235094259e-05,
+      2.1791870820750276e-05,
+      1.0843367486931357e-05,
+      1.0325545134694616e-05,
+      2.3319817792728398e-05,
+      1.0078847909670042e-05,
+      9.229323260119096e-06
+    ],
+    "nG": [
+      0.00022490909198000713,
+      0.0008272912319257322,
+      5.367000215519836e-05,
+      1.9693227659345232e-05,
+      9.050907411759503e-06,
+      1.6004022017879112e-05,
+      4.200011205735131e-06,
+      2.7956552661480424e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 17.162346076597096,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 64,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 7,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "partial",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 61,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}
