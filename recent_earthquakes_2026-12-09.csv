@@ -1,1 +1,4 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-09 14:49:05.132,-48.8764,123.7123,10.0,5.9,western Indian-Antarctic Ridge,earthquake,
+2026-12-09 11:07:18.213,3.8238,122.9091,544.101,5.3,"268 km SSE of Tabiauan, Philippines",earthquake,
+2026-12-09 09:08:54.566,-6.9292,146.9016,24.326,5.1,"25 km SSW of Lae, Papua New Guinea",earthquake,
