@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "CNB",
+  "observation_date": "2026-12-09",
+  "metadata": {
+    "name": "Chambon-la-For\u00eat",
+    "country": "France",
+    "latitude": 48.025,
+    "longitude": 2.267,
+    "timezone": "Europe/Paris"
+  },
+  "observation": {
+    "date": "2026-12-09",
+    "station": "CNB",
+    "timestamps": [
+      "2026-12-08T19:29:59",
+      "2026-12-08T20:29:59",
+      "2026-12-08T21:29:59",
+      "2026-12-08T22:29:59",
+      "2026-12-08T23:29:59",
+      "2026-12-09T00:29:59",
+      "2026-12-09T01:29:59",
+      "2026-12-09T02:29:59"
+    ],
+    "P": [
+      0.6375700726231256,
+      0.3988369507299194,
+      0.3791644631078731,
+      0.6024533765405944,
+      0.13901068317717089,
+      0.5443920966253841,
+      0.37824284447363615,
+      0.4841373153462808
+    ],
+    "nZ": [
+      7.5528125300451785e-06,
+      4.84837696040942e-06,
+      5.311954823580997e-06,
+      1.2245338886740742e-05,
+      4.928042006076341e-06,
+      5.25249686219991e-06,
+      1.6992799656552352e-05,
+      1.857540728827835e-05
+    ],
+    "nG": [
+      1.1846246952858036e-05,
+      1.2156288306628332e-05,
+      1.4009632601222268e-05,
+      2.0325786797072802e-05,
+      3.545081495495917e-05,
+      9.648370898033708e-06,
+      4.492563416553083e-05,
+      3.8368055300575685e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 4.6005668899159105,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 64,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 7,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}
