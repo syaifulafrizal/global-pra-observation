@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "TUC",
+  "observation_date": "2026-12-10",
+  "metadata": {
+    "name": "Tucson",
+    "country": "USA",
+    "latitude": 32.174,
+    "longitude": -110.734,
+    "timezone": "America/Phoenix"
+  },
+  "observation": {
+    "date": "2026-12-10",
+    "station": "TUC",
+    "timestamps": [
+      "2026-12-10T03:29:59",
+      "2026-12-10T04:29:59",
+      "2026-12-10T05:29:59",
+      "2026-12-10T06:29:59",
+      "2026-12-10T07:29:59",
+      "2026-12-10T08:29:59",
+      "2026-12-10T09:29:59",
+      "2026-12-10T10:29:59"
+    ],
+    "P": [
+      0.5237933295274312,
+      0.4079944745799351,
+      0.26781813069859084,
+      0.3590981013190854,
+      1.074201735488419,
+      0.5844316156039647,
+      1.0170991937931837,
+      0.7106998380785368
+    ],
+    "nZ": [
+      1.4955588275309896e-05,
+      1.6014547587321684e-05,
+      2.2190846111078647e-05,
+      2.3704560486318567e-05,
+      2.408091662107311e-05,
+      1.3751459852147925e-05,
+      2.296154088232086e-05,
+      1.958360740923721e-05
+    ],
+    "nG": [
+      2.8552460354550328e-05,
+      3.925187370199074e-05,
+      8.285789335171179e-05,
+      6.601137794726265e-05,
+      2.2417499269933667e-05,
+      2.3529630302318362e-05,
+      2.2575517729679616e-05,
+      2.755538465040863e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 2.4211641117941127,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 64,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 7,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}
