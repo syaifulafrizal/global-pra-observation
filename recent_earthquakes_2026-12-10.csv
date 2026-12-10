@@ -1,1 +1,2 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-10 02:07:37.210,-15.4948,-174.8281,273.043,5.1,"121 km WNW of Hihifo, Tonga",earthquake,

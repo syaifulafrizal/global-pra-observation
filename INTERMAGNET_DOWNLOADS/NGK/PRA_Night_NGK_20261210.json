@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-10",
+  "station": "NGK",
+  "timestamps": [
+    "2026-12-10T00:29:59",
+    "2026-12-10T01:29:59",
+    "2026-12-10T02:29:59"
+  ],
+  "P": [
+    0.7547241437833699,
+    0.755856725803259,
+    0.7410854174078642
+  ],
+  "nZ": [
+    0.00012976093023294355,
+    8.795621104526961e-05,
+    9.599156082323785e-05
+  ],
+  "nG": [
+    0.0001719316008395633,
+    0.00011636624778564663,
+    0.00012952833582799794
+  ],
+  "isAnomalous": [
+    false,
+    false,
+    false
+  ],
+  "isQuiet": [
+    true,
+    true,
+    true
+  ],
+  "threshold": 1.6525053993623389,
+  "nAnomHours": 0,
+  "is_anomalous": false,
+  "analysis_version": 3,
+  "threshold_method": "k_sigma",
+  "baseline_samples": 24,
+  "baseline_source": "historical_and_current",
+  "baseline_window_days": 14,
+  "baseline_historical_nights": 7,
+  "baseline_includes_observation": true,
+  "quiet_policy": "assume_quiet_when_symh_unavailable",
+  "nz_guard_method": "fixed_power",
+  "data_quality": {
+    "status": "partial",
+    "expected_hours": 8,
+    "valid_hours": 3,
+    "invalid_samples": 18179,
+    "symh_verified": false,
+    "symh_covered_hours": 0,
+    "assumed_quiet_hours": 3
+  }
+}
