@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "station": "LRM",
+  "observation_date": "2026-12-11",
+  "metadata": {
+    "name": "L'Aquila",
+    "country": "Italy",
+    "latitude": 42.383,
+    "longitude": 13.317,
+    "timezone": "Europe/Rome"
+  },
+  "observation": {
+    "date": "2026-12-11",
+    "station": "LRM",
+    "timestamps": [
+      "2026-12-10T19:29:59",
+      "2026-12-10T20:29:59",
+      "2026-12-10T21:29:59",
+      "2026-12-10T22:29:59",
+      "2026-12-10T23:29:59",
+      "2026-12-11T00:29:59",
+      "2026-12-11T01:29:59"
+    ],
+    "P": [
+      0.3898997704490961,
+      0.3853883702993996,
+      0.37791988558379974,
+      0.39976646968463414,
+      0.39130201225578193,
+      0.350047885874519,
+      0.3610551884722933
+    ],
+    "nZ": [
+      0.0010475754889639705,
+      0.0007202509978237901,
+      0.0009169706947448683,
+      0.0009827896796726682,
+      0.0011637966469970056,
+      0.000948224026477044,
+      0.001122047553574885
+    ],
+    "nG": [
+      0.0026867814970943623,
+      0.0018688965556076414,
+      0.0024263626491322584,
+      0.002458409482035766,
+      0.0029741647386067314,
+      0.00270884088932036,
+      0.0031076898751199885
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 4.5163929264017195,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 71,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 8,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "partial",
+      "expected_hours": 8,
+      "valid_hours": 7,
+      "invalid_samples": 1293,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 7
+    }
+  }
+}
