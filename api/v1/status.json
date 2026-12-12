@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-12T00:15:58.474694",
-  "latest_observation_date": "2026-12-12",
+  "updated_at": "2026-12-13T00:16:03.079210",
+  "latest_observation_date": "2026-12-13",
   "available_dates": [
+    "2026-12-13",
     "2026-12-12",
     "2026-12-11",
     "2026-12-10",
     "2026-12-09",
     "2026-12-08",
-    "2026-12-07",
-    "2026-12-06"
+    "2026-12-07"
   ],
   "station_count": 51,
-  "usable_observations": 19,
+  "usable_observations": 18,
   "anomalies": [],
   "semantics": "Anomaly observations are research signals, not earthquake predictions."
 }

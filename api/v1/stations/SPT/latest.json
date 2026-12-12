@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "station": "SPT",
-  "observation_date": "2026-12-11",
+  "observation_date": "2026-12-12",
   "metadata": {
     "name": "San Pablo-Toledo",
     "country": "Spain",
@@ -10,35 +10,35 @@
     "timezone": "Europe/Madrid"
   },
   "observation": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "station": "SPT",
     "timestamps": [
-      "2026-12-10T19:29:59",
-      "2026-12-10T20:29:59",
-      "2026-12-10T21:29:59",
-      "2026-12-10T22:29:59",
-      "2026-12-10T23:29:59"
+      "2026-12-11T19:29:59",
+      "2026-12-11T20:29:59",
+      "2026-12-11T21:29:59",
+      "2026-12-11T22:29:59",
+      "2026-12-12T00:29:59"
     ],
     "P": [
-      0.8611624000631595,
-      0.3893810175874379,
-      0.5303865506048011,
-      0.6654564759108333,
-      0.5149945970888447
+      0.8379014372333006,
+      0.40610303335607173,
+      0.24397062504893083,
+      0.43555211012334943,
+      0.44953044046387525
     ],
     "nZ": [
-      2.399462383180565e-05,
-      1.4848004671733443e-05,
-      1.4045753737799475e-05,
-      1.4137428495907673e-05,
-      1.4469023550972385e-05
+      2.3493402090085237e-05,
+      1.4458491149015199e-05,
+      1.442788870414593e-05,
+      1.4027165273417419e-05,
+      1.0776027304893813e-05
     ],
     "nG": [
-      2.786306488769811e-05,
-      3.813232797975117e-05,
-      2.6482107666159837e-05,
-      2.1244707967650753e-05,
-      2.8095486113374215e-05
+      2.8038383807597966e-05,
+      3.5603011948787816e-05,
+      5.913781096085755e-05,
+      3.2205481152289426e-05,
+      2.3971741032206664e-05
     ],
     "isAnomalous": [
       false,
@@ -54,15 +54,15 @@
       true,
       true
     ],
-    "threshold": 1.233835237525911,
+    "threshold": 1.2873772452823684,
     "nAnomHours": 0,
     "is_anomalous": false,
     "analysis_version": 3,
     "threshold_method": "k_sigma",
-    "baseline_samples": 5,
-    "baseline_source": "warmup",
+    "baseline_samples": 10,
+    "baseline_source": "historical_and_current",
     "baseline_window_days": 14,
-    "baseline_historical_nights": 0,
+    "baseline_historical_nights": 1,
     "baseline_includes_observation": true,
     "quiet_policy": "assume_quiet_when_symh_unavailable",
     "nz_guard_method": "fixed_power",
@@ -70,7 +70,7 @@
       "status": "partial",
       "expected_hours": 8,
       "valid_hours": 5,
-      "invalid_samples": 10800,
+      "invalid_samples": 5774,
       "symh_verified": false,
       "symh_covered_hours": 0,
       "assumed_quiet_hours": 5

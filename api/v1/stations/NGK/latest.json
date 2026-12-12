@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "station": "NGK",
-  "observation_date": "2026-12-11",
+  "observation_date": "2026-12-12",
   "metadata": {
     "name": "Niemegk",
     "country": "Germany",
@@ -10,27 +10,27 @@
     "timezone": "Europe/Berlin"
   },
   "observation": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "station": "NGK",
     "timestamps": [
-      "2026-12-11T00:29:59",
-      "2026-12-11T01:29:59",
-      "2026-12-11T02:29:59"
+      "2026-12-12T00:29:59",
+      "2026-12-12T01:29:59",
+      "2026-12-12T02:29:59"
     ],
     "P": [
-      0.4632394061359047,
-      0.24216399514511783,
-      0.8150171254616909
+      0.9070314757326507,
+      0.751007221650774,
+      0.896632820740974
     ],
     "nZ": [
-      0.0001376636279430051,
-      0.00016109025423421643,
-      0.00013042594138541514
+      0.00010604334578241282,
+      0.00012256592192005732,
+      0.00011789221573080913
     ],
     "nG": [
-      0.0002971759874474442,
-      0.0006652114164935311,
-      0.0001600284672687478
+      0.00011691253128427189,
+      0.0001632020550356994,
+      0.00013148327052469867
     ],
     "isAnomalous": [
       false,
@@ -42,15 +42,15 @@
       true,
       true
     ],
-    "threshold": 1.739764844783719,
+    "threshold": 1.7017478387281844,
     "nAnomHours": 0,
     "is_anomalous": false,
     "analysis_version": 3,
     "threshold_method": "k_sigma",
-    "baseline_samples": 27,
+    "baseline_samples": 30,
     "baseline_source": "historical_and_current",
     "baseline_window_days": 14,
-    "baseline_historical_nights": 8,
+    "baseline_historical_nights": 9,
     "baseline_includes_observation": true,
     "quiet_policy": "assume_quiet_when_symh_unavailable",
     "nz_guard_method": "fixed_power",
@@ -58,7 +58,7 @@
       "status": "partial",
       "expected_hours": 8,
       "valid_hours": 3,
-      "invalid_samples": 18000,
+      "invalid_samples": 18179,
       "symh_verified": false,
       "symh_covered_hours": 0,
       "assumed_quiet_hours": 3
