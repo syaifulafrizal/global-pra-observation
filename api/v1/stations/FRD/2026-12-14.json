@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "FRD",
+  "observation_date": "2026-12-14",
+  "metadata": {
+    "name": "Fredericksburg",
+    "country": "USA",
+    "latitude": 38.205,
+    "longitude": -77.373,
+    "timezone": "America/New_York"
+  },
+  "observation": {
+    "date": "2026-12-14",
+    "station": "FRD",
+    "timestamps": [
+      "2026-12-14T01:29:59",
+      "2026-12-14T02:29:59",
+      "2026-12-14T03:29:59",
+      "2026-12-14T04:29:59",
+      "2026-12-14T05:29:59",
+      "2026-12-14T06:29:59",
+      "2026-12-14T07:29:59",
+      "2026-12-14T08:29:59"
+    ],
+    "P": [
+      0.2776408479638505,
+      0.21329405532229445,
+      0.41168472178272786,
+      0.32907896949466847,
+      0.3899328445371717,
+      0.4279067616989868,
+      0.572226560451567,
+      0.5001431450167423
+    ],
+    "nZ": [
+      1.0678041713108292e-05,
+      1.0683521292527124e-05,
+      1.0646225003254655e-05,
+      9.231111173539774e-06,
+      1.0982698540665118e-05,
+      7.163569818822098e-06,
+      7.977328020450791e-06,
+      7.664166450273303e-06
+    ],
+    "nG": [
+      3.845990887658792e-05,
+      5.008822808673203e-05,
+      2.5860141122442098e-05,
+      2.805135553850496e-05,
+      2.81656154246277e-05,
+      1.6740959620220603e-05,
+      1.3940855898327336e-05,
+      1.5323945807588236e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 0.8256823373722337,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 8,
+    "baseline_source": "warmup",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 0,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}
