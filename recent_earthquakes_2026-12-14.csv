@@ -1,1 +1,5 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-14 14:53:24.640,52.29,159.5108,47.512,5.2,"103 km SE of Vilyuchinsk, Russia",earthquake,
+2026-12-14 10:08:23.499,59.4069,163.8266,10.0,5.7,"46 km ENE of Ossora, Russia",earthquake,
+2026-12-14 04:55:58.474,-7.5759,156.0153,95.477,5.1,"108 km WNW of Gizo, Solomon Islands",earthquake,
+2026-12-14 02:09:23.581,-15.6923,-173.1255,10.0,5.2,"77 km ENE of Hihifo, Tonga",earthquake,

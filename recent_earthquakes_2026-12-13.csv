@@ -1,4 +1,8 @@
 time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-13 22:09:50.202,16.2543,-96.4709,10.0,5.2,"5 km ESE of Santa Catarina Roatina, Mexico",earthquake,
+2026-12-13 21:13:20.947,35.8443,105.3684,10.0,5.4,"73 km ENE of Dingxi, China",earthquake,
+2026-12-13 19:45:44.514,51.7446,176.6626,10.0,5.4,"266 km ESE of Attu Station, Alaska",earthquake,
+2026-12-13 18:15:12.991,-6.1878,151.2795,10.0,5.1,"144 km ESE of Kimbe, Papua New Guinea",earthquake,
 2026-12-13 08:55:31.659,13.0897,146.7936,10.0,5.0,"212 km ESE of Yigo Village, Guam",earthquake,
 2026-12-13 08:39:06.191,-10.8235,165.6932,10.0,5.1,"15 km SW of Lata, Solomon Islands",earthquake,
 2026-12-13 01:15:54.844,21.783,143.9904,150.117,5.0,Mariana Islands region,earthquake,
