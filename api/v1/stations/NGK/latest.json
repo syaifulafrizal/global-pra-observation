@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "station": "NGK",
-  "observation_date": "2026-12-14",
+  "observation_date": "2026-12-16",
   "metadata": {
     "name": "Niemegk",
     "country": "Germany",
@@ -10,27 +10,27 @@
     "timezone": "Europe/Berlin"
   },
   "observation": {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "station": "NGK",
     "timestamps": [
-      "2026-12-14T00:29:59",
-      "2026-12-14T01:29:59",
-      "2026-12-14T02:29:59"
+      "2026-12-16T00:29:59",
+      "2026-12-16T01:29:59",
+      "2026-12-16T02:29:59"
     ],
     "P": [
-      0.8323293870113793,
-      0.978419835564184,
-      0.3870966244073394
+      0.7283355760696626,
+      0.9950260363803924,
+      0.74535783691534
     ],
     "nZ": [
-      9.525815989489333e-05,
-      9.350958323644787e-05,
-      0.0001139371212384163
+      9.131231769497064e-05,
+      0.0001051756974415937,
+      9.986236310339562e-05
     ],
     "nG": [
-      0.00011444767105596742,
-      9.557204365396747e-05,
-      0.0002943376770925312
+      0.00012537121719046298,
+      0.00010570145262147258,
+      0.00013397908783876957
     ],
     "isAnomalous": [
       false,
@@ -42,15 +42,15 @@
       true,
       true
     ],
-    "threshold": 1.67354191146612,
+    "threshold": 1.6483680678405315,
     "nAnomHours": 0,
     "is_anomalous": false,
     "analysis_version": 3,
     "threshold_method": "k_sigma",
-    "baseline_samples": 36,
+    "baseline_samples": 33,
     "baseline_source": "historical_and_current",
     "baseline_window_days": 14,
-    "baseline_historical_nights": 11,
+    "baseline_historical_nights": 10,
     "baseline_includes_observation": true,
     "quiet_policy": "assume_quiet_when_symh_unavailable",
     "nz_guard_method": "fixed_power",
@@ -58,7 +58,7 @@
       "status": "partial",
       "expected_hours": 8,
       "valid_hours": 3,
-      "invalid_samples": 18000,
+      "invalid_samples": 18179,
       "symh_verified": false,
       "symh_covered_hours": 0,
       "assumed_quiet_hours": 3
