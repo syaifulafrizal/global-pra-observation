@@ -1,1 +1,4 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-15 19:12:27.705,-15.9244,167.218,34.061,5.3,"24 km NW of Norsup, Vanuatu",earthquake,
+2026-12-15 14:11:57.501,-60.2123,-27.3185,113.689,5.2,South Sandwich Islands region,earthquake,
+2026-12-15 06:21:57.042,59.3804,163.9549,10.0,5.3,"52 km ENE of Ossora, Russia",earthquake,
