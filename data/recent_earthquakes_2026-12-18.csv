@@ -1,0 +1,5 @@
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-18 12:54:45.853,44.0264,147.6085,79.744,7.1,"East of Hokkaido, Japan",earthquake,
+2026-12-18 07:06:48.168,-9.4871,121.3981,104.467,5.9,"76 km SSW of Ende, Indonesia",earthquake,
+2026-12-18 03:45:23.218,59.3649,163.9563,10.0,5.2,"52 km ENE of Ossora, Russia",earthquake,
+2026-12-18 03:11:21.365,59.425,164.0558,10.0,5.2,"59 km ENE of Ossora, Russia",earthquake,

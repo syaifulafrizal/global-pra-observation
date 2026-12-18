@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-18",
+  "station": "GUA",
+  "timestamps": [
+    "2026-12-17T15:29:59",
+    "2026-12-17T16:29:59",
+    "2026-12-17T17:29:59"
+  ],
+  "P": [
+    0.6573740466466046,
+    0.40901687265350667,
+    0.7565713251306144
+  ],
+  "nZ": [
+    1.3347281110991597e-05,
+    1.5095696025346552e-05,
+    1.1614434384925161e-05
+  ],
+  "nG": [
+    2.030393682117316e-05,
+    3.6907269686487176e-05,
+    1.535140706386149e-05
+  ],
+  "isAnomalous": [
+    false,
+    false,
+    false
+  ],
+  "isQuiet": [
+    true,
+    true,
+    true
+  ],
+  "threshold": 2.2092301254212847,
+  "nAnomHours": 0,
+  "is_anomalous": false,
+  "analysis_version": 3,
+  "threshold_method": "k_sigma",
+  "baseline_samples": 83,
+  "baseline_source": "historical_and_current",
+  "baseline_window_days": 14,
+  "baseline_historical_nights": 10,
+  "baseline_includes_observation": true,
+  "quiet_policy": "assume_quiet_when_symh_unavailable",
+  "nz_guard_method": "fixed_power",
+  "data_quality": {
+    "status": "partial",
+    "expected_hours": 8,
+    "valid_hours": 3,
+    "invalid_samples": 15958,
+    "symh_verified": false,
+    "symh_covered_hours": 0,
+    "assumed_quiet_hours": 3
+  }
+}
