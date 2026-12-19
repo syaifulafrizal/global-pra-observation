@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "KNY",
+  "observation_date": "2026-12-19",
+  "metadata": {
+    "name": "Kanozan",
+    "country": "Japan",
+    "latitude": 35.26,
+    "longitude": 139.951,
+    "timezone": "Asia/Tokyo"
+  },
+  "observation": {
+    "date": "2026-12-19",
+    "station": "KNY",
+    "timestamps": [
+      "2026-12-18T11:29:59",
+      "2026-12-18T12:29:59",
+      "2026-12-18T13:29:59",
+      "2026-12-18T14:29:59",
+      "2026-12-18T15:29:59",
+      "2026-12-18T16:29:59",
+      "2026-12-18T17:29:59",
+      "2026-12-18T18:29:59"
+    ],
+    "P": [
+      0.8179804517280895,
+      0.14628739303676744,
+      0.35773611349391754,
+      0.3011526388671944,
+      0.8438565210970258,
+      0.4119763961525427,
+      0.4984047626217955,
+      1.1987822479777726
+    ],
+    "nZ": [
+      9.426716429056855e-07,
+      1.7729693731344482e-06,
+      3.815203514180676e-06,
+      7.889150736023073e-07,
+      4.875810574821862e-06,
+      1.1639247372873824e-06,
+      1.8315788731760536e-06,
+      1.2866202942430754e-06
+    ],
+    "nG": [
+      1.1524378619491084e-06,
+      1.211976873966737e-05,
+      1.0664854260640768e-05,
+      2.619651870127599e-06,
+      5.778009001439294e-06,
+      2.8252219014421772e-06,
+      3.6748823657728782e-06,
+      1.0732727285655731e-06
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 3.155088853501983,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 96,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 11,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}
