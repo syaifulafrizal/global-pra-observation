@@ -1,1 +1,4 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-19 06:03:01.622,-5.059,130.4188,10,5.7,"252 km SE of Masohi, Indonesia",earthquake,
+2026-12-19 04:56:46.701,13.7809,-91.9133,35,5.5,"56 km S of Champerico, Guatemala",earthquake,
+2026-12-19 04:12:31.922,13.8943,-91.8242,35,5.3,"45 km SSE of Champerico, Guatemala",earthquake,
