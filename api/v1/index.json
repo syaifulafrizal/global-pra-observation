@@ -4,15 +4,15 @@
   "description": "Completed nighttime observations. Dates are station-local night-end dates; recorded timestamps retain their source meaning.",
   "read_only": true,
   "available_dates": [
+    "2026-12-21",
     "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
-    "2026-12-15",
-    "2026-12-14"
+    "2026-12-15"
   ],
-  "latest_observation_date": "2026-12-20",
+  "latest_observation_date": "2026-12-21",
   "endpoints": {
     "status": "status.json",
     "stations": "stations.json",

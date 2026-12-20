@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T00:08:28.531783",
-  "latest_observation_date": "2026-12-20",
+  "updated_at": "2026-12-21T00:09:55.713844",
+  "latest_observation_date": "2026-12-21",
   "available_dates": [
+    "2026-12-21",
     "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
-    "2026-12-15",
-    "2026-12-14"
+    "2026-12-15"
   ],
   "station_count": 51,
   "usable_observations": 19,
