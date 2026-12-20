@@ -1,1 +1,4 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-20 13:09:25.881,-17.6194,-172.5998,10,5.2,"185 km NE of Neiafu, Tonga",earthquake,
+2026-12-20 08:56:45.246,45.951,-27.619,10,5.4,northern Mid-Atlantic Ridge,earthquake,
+2026-12-20 01:00:18.662,-60.9289,-23.2279,10,5.8,South Sandwich Islands region,earthquake,
