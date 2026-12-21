@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "FUR",
+  "observation_date": "2026-12-21",
+  "metadata": {
+    "name": "F\u00fcrstenfeldbruck",
+    "country": "Germany",
+    "latitude": 48.167,
+    "longitude": 11.275,
+    "timezone": "Europe/Berlin"
+  },
+  "observation": {
+    "date": "2026-12-21",
+    "station": "FUR",
+    "timestamps": [
+      "2026-12-20T19:29:59",
+      "2026-12-20T20:29:59",
+      "2026-12-20T21:29:59",
+      "2026-12-20T22:29:59",
+      "2026-12-20T23:29:59",
+      "2026-12-21T00:29:59",
+      "2026-12-21T01:29:59",
+      "2026-12-21T02:29:59"
+    ],
+    "P": [
+      1.6524028210697261,
+      1.3043156257231159,
+      0.2141072845831926,
+      0.43861623311794096,
+      0.05893471043764199,
+      0.2676451021747635,
+      0.6482351115152942,
+      1.0359518924770488
+    ],
+    "nZ": [
+      3.200363140258374e-05,
+      4.5531410584756225e-05,
+      2.914453633608031e-05,
+      3.5073892102917106e-05,
+      5.8878914097187586e-05,
+      1.849369382035846e-05,
+      1.4434260335950872e-05,
+      1.780143219575969e-05
+    ],
+    "nG": [
+      1.936793558719862e-05,
+      3.490827656037126e-05,
+      0.00013612118052319717,
+      7.996487465498335e-05,
+      0.0009990532516399916,
+      6.909782271406066e-05,
+      2.226701405021057e-05,
+      1.7183647546793857e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 5.277920270412857,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 94,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 11,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}
