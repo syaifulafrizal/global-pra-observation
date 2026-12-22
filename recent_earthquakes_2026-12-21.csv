@@ -1,3 +1,5 @@
 time,latitude,longitude,depth,magnitude,place,type,id
-2026-12-21 12:40:37.432,38.866,43.6766,10,5.3,"32 km ESE of Erciş, Turkey",earthquake,
-2026-12-21 07:23:11.957,-27.7143,-65.5325,10,5.0,"8 km NE of La Cocha, Argentina",earthquake,
+2026-12-21 20:47:04.311,52.2169,-174.9995,118.503,5.5,"54 km W of Atka, Alaska",earthquake,
+2026-12-21 18:55:31.717,29.1149,141.4622,54.115,5.1,"Izu Islands, Japan region",earthquake,
+2026-12-21 12:40:37.432,38.866,43.6766,10.0,5.3,"32 km ESE of Erciş, Turkey",earthquake,
+2026-12-21 07:23:11.957,-27.7143,-65.5325,10.0,5.0,"8 km NE of La Cocha, Argentina",earthquake,
