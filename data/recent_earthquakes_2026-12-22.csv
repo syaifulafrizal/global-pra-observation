@@ -1,1 +1,2 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-22 09:30:13.456,-6.0516,104.4741,30.82,5,"111 km SW of Bandar Lampung, Indonesia",earthquake,

@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "ASP",
+  "observation_date": "2026-12-22",
+  "metadata": {
+    "name": "Alice Springs",
+    "country": "Australia",
+    "latitude": -23.796,
+    "longitude": 133.888,
+    "timezone": "Australia/Darwin"
+  },
+  "observation": {
+    "date": "2026-12-22",
+    "station": "ASP",
+    "timestamps": [
+      "2026-12-21T10:59:59",
+      "2026-12-21T11:59:59",
+      "2026-12-21T12:59:59",
+      "2026-12-21T13:59:59",
+      "2026-12-21T14:59:59",
+      "2026-12-21T15:59:59",
+      "2026-12-21T16:59:59",
+      "2026-12-21T17:59:59"
+    ],
+    "P": [
+      0.2677907009562411,
+      0.37887336728812077,
+      0.27283256126999555,
+      0.29780470037325635,
+      0.8913732579865469,
+      1.0119563531705418,
+      1.5355151399855316,
+      0.926444971896849
+    ],
+    "nZ": [
+      1.3701484083655419e-05,
+      1.6460545576395284e-05,
+      1.3755196121050103e-05,
+      1.9874163596851885e-05,
+      1.3390499572744277e-05,
+      1.4429166452353669e-05,
+      1.790417270652336e-05,
+      1.6482689741192766e-05
+    ],
+    "nG": [
+      5.11648986866588e-05,
+      4.344603500165684e-05,
+      5.041625551225148e-05,
+      6.673556049297548e-05,
+      1.50223258918391e-05,
+      1.4258684583723314e-05,
+      1.16600430958252e-05,
+      1.77913316399627e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 2.7200226506334833,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 96,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 11,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}
