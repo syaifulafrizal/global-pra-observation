@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-23",
+  "station": "KNY",
+  "timestamps": [
+    "2026-12-22T11:29:59",
+    "2026-12-22T12:29:59",
+    "2026-12-22T13:29:59",
+    "2026-12-22T14:29:59",
+    "2026-12-22T15:29:59",
+    "2026-12-22T16:29:59",
+    "2026-12-22T17:29:59",
+    "2026-12-22T18:29:59"
+  ],
+  "P": [
+    0.36746096566813014,
+    0.49834031667679063,
+    1.258213522666295,
+    0.5591608745204121,
+    1.0209182757106838,
+    0.49754124478593076,
+    0.6699771917122535,
+    0.5084637663826871
+  ],
+  "nZ": [
+    4.191413516559857e-06,
+    3.886012879893423e-06,
+    2.0469489404361287e-06,
+    8.847671480648903e-07,
+    1.1570641462585632e-06,
+    1.0104145732362372e-06,
+    1.9851407632082287e-06,
+    2.773054719211872e-06
+  ],
+  "nG": [
+    1.1406418390423824e-05,
+    7.79790988176014e-06,
+    1.6268692901173209e-06,
+    1.582312333322227e-06,
+    1.1333562869693024e-06,
+    2.0308157038739017e-06,
+    2.9629975285200767e-06,
+    5.4537902256830175e-06
+  ],
+  "isAnomalous": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "isQuiet": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "threshold": 1.718647295920215,
+  "nAnomHours": 0,
+  "is_anomalous": false,
+  "analysis_version": 3,
+  "threshold_method": "k_sigma",
+  "baseline_samples": 96,
+  "baseline_source": "historical_and_current",
+  "baseline_window_days": 14,
+  "baseline_historical_nights": 11,
+  "baseline_includes_observation": true,
+  "quiet_policy": "assume_quiet_when_symh_unavailable",
+  "nz_guard_method": "fixed_power",
+  "data_quality": {
+    "status": "complete",
+    "expected_hours": 8,
+    "valid_hours": 8,
+    "invalid_samples": 0,
+    "symh_verified": false,
+    "symh_covered_hours": 0,
+    "assumed_quiet_hours": 8
+  }
+}

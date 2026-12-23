@@ -1,2 +1,4 @@
 time,latitude,longitude,depth,magnitude,place,type,id
-2026-12-22 09:30:13.456,-6.0516,104.4741,30.82,5,"111 km SW of Bandar Lampung, Indonesia",earthquake,
+2026-12-22 20:21:08.767,-17.2391,-172.1082,10.0,5.2,"229 km SE of Hihifo, Tonga",earthquake,
+2026-12-22 17:43:31.332,64.6137,-17.7905,10.0,5.4,"120 km S of Akureyri, Iceland",earthquake,
+2026-12-22 09:30:13.456,-6.0516,104.4741,30.82,5.0,"111 km SW of Bandar Lampung, Indonesia",earthquake,

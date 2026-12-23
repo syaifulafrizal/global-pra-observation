@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "station": "HON",
-  "observation_date": "2026-12-22",
+  "observation_date": "2026-12-23",
   "metadata": {
     "name": "Honolulu",
     "country": "USA",
@@ -10,53 +10,33 @@
     "timezone": "Pacific/Honolulu"
   },
   "observation": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "station": "HON",
     "timestamps": [
-      "2026-12-22T06:29:59",
-      "2026-12-22T07:29:59",
-      "2026-12-22T08:29:59",
-      "2026-12-22T09:29:59",
-      "2026-12-22T10:29:59",
-      "2026-12-22T11:29:59",
-      "2026-12-22T12:29:59",
-      "2026-12-22T13:29:59"
+      "2026-12-23T06:29:59",
+      "2026-12-23T07:29:59",
+      "2026-12-23T08:29:59",
+      "2026-12-23T09:29:59"
     ],
     "P": [
-      0.4296091280392393,
-      0.5469985940415042,
-      0.3350578402530485,
-      0.45409155255704525,
-      0.42914549370465455,
-      0.25517402272556355,
-      0.3308632820361764,
-      0.7233864968781023
+      0.36564932331186123,
+      0.37435453406153996,
+      0.3556682466850621,
+      0.42753660650678854
     ],
     "nZ": [
-      1.1927853368673007e-05,
-      1.291080167274491e-05,
-      1.250889302776124e-05,
-      1.2318484981024944e-05,
-      9.515878036795568e-06,
-      7.335063439029948e-06,
-      7.083344998905934e-06,
-      3.191058767372405e-05
+      1.3774094505925852e-05,
+      1.095824594438274e-05,
+      9.274890008399119e-06,
+      9.752092992449608e-06
     ],
     "nG": [
-      2.7764431875813287e-05,
-      2.3602988770690123e-05,
-      3.733353327387905e-05,
-      2.712775631182312e-05,
-      2.2174013653617816e-05,
-      2.8745337635401534e-05,
-      2.1408676584824078e-05,
-      4.4112777625017364e-05
+      3.7670231086898434e-05,
+      2.9272374039368038e-05,
+      2.6077363090025488e-05,
+      2.2809960232714625e-05
     ],
     "isAnomalous": [
-      false,
-      false,
-      false,
-      false,
       false,
       false,
       false,
@@ -66,18 +46,14 @@
       true,
       true,
       true,
-      true,
-      true,
-      true,
-      true,
       true
     ],
-    "threshold": 0.9355433415333521,
+    "threshold": 0.9227933845968426,
     "nAnomHours": 0,
     "is_anomalous": false,
     "analysis_version": 3,
     "threshold_method": "k_sigma",
-    "baseline_samples": 96,
+    "baseline_samples": 92,
     "baseline_source": "historical_and_current",
     "baseline_window_days": 14,
     "baseline_historical_nights": 11,
@@ -85,13 +61,13 @@
     "quiet_policy": "assume_quiet_when_symh_unavailable",
     "nz_guard_method": "fixed_power",
     "data_quality": {
-      "status": "complete",
+      "status": "partial",
       "expected_hours": 8,
-      "valid_hours": 8,
-      "invalid_samples": 0,
+      "valid_hours": 4,
+      "invalid_samples": 11026,
       "symh_verified": false,
       "symh_covered_hours": 0,
-      "assumed_quiet_hours": 8
+      "assumed_quiet_hours": 4
     }
   }
 }

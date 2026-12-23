@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "station": "HON",
+  "observation_date": "2026-12-23",
+  "metadata": {
+    "name": "Honolulu",
+    "country": "USA",
+    "latitude": 21.316,
+    "longitude": -158.003,
+    "timezone": "Pacific/Honolulu"
+  },
+  "observation": {
+    "date": "2026-12-23",
+    "station": "HON",
+    "timestamps": [
+      "2026-12-23T06:29:59",
+      "2026-12-23T07:29:59",
+      "2026-12-23T08:29:59",
+      "2026-12-23T09:29:59"
+    ],
+    "P": [
+      0.36564932331186123,
+      0.37435453406153996,
+      0.3556682466850621,
+      0.42753660650678854
+    ],
+    "nZ": [
+      1.3774094505925852e-05,
+      1.095824594438274e-05,
+      9.274890008399119e-06,
+      9.752092992449608e-06
+    ],
+    "nG": [
+      3.7670231086898434e-05,
+      2.9272374039368038e-05,
+      2.6077363090025488e-05,
+      2.2809960232714625e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 0.9227933845968426,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 92,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 11,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "partial",
+      "expected_hours": 8,
+      "valid_hours": 4,
+      "invalid_samples": 11026,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 4
+    }
+  }
+}

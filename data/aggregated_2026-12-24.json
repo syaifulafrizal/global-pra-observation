@@ -1,0 +1,2128 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-23T16:08:07.389221",
+  "stations": {
+    "API": {
+      "date": "2026-12-24",
+      "station": "API",
+      "timestamps": [
+        "2026-12-23T07:29:59",
+        "2026-12-23T08:29:59",
+        "2026-12-23T09:29:59",
+        "2026-12-23T10:29:59",
+        "2026-12-23T11:29:59",
+        "2026-12-23T12:29:59",
+        "2026-12-23T13:29:59",
+        "2026-12-23T14:29:59"
+      ],
+      "P": [
+        2.748242381530572,
+        1.1735613830184988,
+        5.831397014920637,
+        2.3184884190786232,
+        3.0221190068823347,
+        5.2143361475292,
+        1.8516971115209153,
+        11.936403672597242
+      ],
+      "nZ": [
+        0.00012504127406985944,
+        0.00012250245329894048,
+        0.00017963308126358563,
+        0.00024232487553923275,
+        0.0002331138509221027,
+        0.00021202908211442683,
+        0.00026471996775451233,
+        0.00032519223101692773
+      ],
+      "nG": [
+        4.549863393061441e-05,
+        0.00010438521160593564,
+        3.0804467746573135e-05,
+        0.00010451847572114836,
+        7.713589385170725e-05,
+        4.066271834333049e-05,
+        0.00014296072835426156,
+        2.724373604785847e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 39.91116779711669,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 96,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "partial",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 1,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "ASP": {
+      "date": "2026-12-23",
+      "station": "ASP",
+      "timestamps": [
+        "2026-12-22T10:59:59",
+        "2026-12-22T11:59:59",
+        "2026-12-22T12:59:59",
+        "2026-12-22T13:59:59",
+        "2026-12-22T14:59:59",
+        "2026-12-22T15:59:59",
+        "2026-12-22T16:59:59",
+        "2026-12-22T17:59:59"
+      ],
+      "P": [
+        1.0677398972788272,
+        1.0034982007309439,
+        1.5285980227626708,
+        1.3969103038501436,
+        0.9411762412948519,
+        1.0302189565586208,
+        0.3210882427530552,
+        0.7588648711850227
+      ],
+      "nZ": [
+        1.3865106942059583e-05,
+        1.6744735945040363e-05,
+        2.2156914188153854e-05,
+        1.4747157371026405e-05,
+        1.5907669747887343e-05,
+        1.3037147223817648e-05,
+        1.4576799234426791e-05,
+        1.2664947730447891e-05
+      ],
+      "nG": [
+        1.2985472377116652e-05,
+        1.6686363695364443e-05,
+        1.4494925322557428e-05,
+        1.0556982313309959e-05,
+        1.690190322484329e-05,
+        1.2654734356051249e-05,
+        4.539810959580236e-05,
+        1.6689331936884435e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 2.722014498711094,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 96,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "complete",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 0,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "BOU": {
+      "date": "2026-12-23",
+      "station": "BOU",
+      "timestamps": [
+        "2026-12-23T03:29:59",
+        "2026-12-23T04:29:59",
+        "2026-12-23T05:29:59",
+        "2026-12-23T06:29:59",
+        "2026-12-23T07:29:59",
+        "2026-12-23T08:29:59",
+        "2026-12-23T09:29:59",
+        "2026-12-23T10:29:59"
+      ],
+      "P": [
+        1.8904996827706848,
+        1.5493558753411536,
+        1.8648118379218068,
+        1.5792817906078436,
+        1.557845166938093,
+        1.6029840661131523,
+        1.0991192228118953,
+        0.535980137232631
+      ],
+      "nZ": [
+        2.0301809224945304e-05,
+        2.1657362445348104e-05,
+        2.3900743798895042e-05,
+        1.9421015199967752e-05,
+        2.3994315059334044e-05,
+        2.5100340993431307e-05,
+        1.9121563645687373e-05,
+        1.904991792663252e-05
+      ],
+      "nG": [
+        1.073885883714686e-05,
+        1.3978300782949145e-05,
+        1.2816705317320718e-05,
+        1.2297371701153392e-05,
+        1.540224636476184e-05,
+        1.5658509353928608e-05,
+        1.739716970536495e-05,
+        3.554220875607616e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 3.7882236386725756,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 96,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "partial",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 114,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "CNB": {
+      "date": "2026-12-23",
+      "station": "CNB",
+      "timestamps": [
+        "2026-12-22T19:29:59",
+        "2026-12-22T20:29:59",
+        "2026-12-22T21:29:59",
+        "2026-12-22T22:29:59",
+        "2026-12-22T23:29:59",
+        "2026-12-23T00:29:59",
+        "2026-12-23T01:29:59",
+        "2026-12-23T02:29:59"
+      ],
+      "P": [
+        1.1050661628315976,
+        0.7328319686183883,
+        0.2833571656458198,
+        0.4015488939460999,
+        0.2528400103754193,
+        0.15194926031062905,
+        0.29640729661340137,
+        0.0975564558125958
+      ],
+      "nZ": [
+        5.318311373778144e-06,
+        7.016865640252139e-06,
+        7.677777047863196e-06,
+        9.129798769639728e-06,
+        6.411073176115991e-06,
+        4.494944888195805e-06,
+        1.9947826987356576e-05,
+        1.2292209584912437e-05
+      ],
+      "nG": [
+        4.812663307100652e-06,
+        9.574999373295724e-06,
+        2.7095757505776215e-05,
+        2.2736456026361825e-05,
+        2.5356244712206613e-05,
+        2.9581880681793473e-05,
+        6.729870423323e-05,
+        0.00012600098560904623
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 3.1888905235665637,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 96,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "complete",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 0,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "EYR": {
+      "date": "2026-12-24",
+      "station": "EYR",
+      "timestamps": [
+        "2026-12-23T07:29:59",
+        "2026-12-23T08:29:59",
+        "2026-12-23T09:29:59",
+        "2026-12-23T10:29:59",
+        "2026-12-23T11:29:59",
+        "2026-12-23T12:29:59",
+        "2026-12-23T13:29:59",
+        "2026-12-23T14:29:59"
+      ],
+      "P": [
+        0.7662398194379209,
+        0.9765251915982972,
+        2.4836674168503565,
+        1.587819473215465,
+        0.7432175152719589,
+        1.0546132413855605,
+        0.8733613308277961,
+        1.0622169593344863
+      ],
+      "nZ": [
+        0.00010053584016494475,
+        9.23402454665735e-05,
+        0.0004610239170308184,
+        0.00029031629190374054,
+        0.00015584187793584584,
+        0.0004739374200737107,
+        0.0002280930687203607,
+        0.0002958104050482941
+      ],
+      "nG": [
+        0.00013120675487563846,
+        9.45600239103289e-05,
+        0.00018562224310027074,
+        0.00018283960916276343,
+        0.0002096854214729049,
+        0.00044939452822633576,
+        0.00026116689698657455,
+        0.0002784839786719551
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 6.350729572570848,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 95,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "partial",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 1,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "FRD": {
+      "date": "2026-12-23",
+      "station": "FRD",
+      "timestamps": [
+        "2026-12-23T01:29:59",
+        "2026-12-23T02:29:59",
+        "2026-12-23T03:29:59",
+        "2026-12-23T04:29:59",
+        "2026-12-23T05:29:59",
+        "2026-12-23T06:29:59",
+        "2026-12-23T07:29:59",
+        "2026-12-23T08:29:59"
+      ],
+      "P": [
+        0.3108277904218304,
+        0.43372895811843626,
+        0.3536733295491968,
+        0.5393126685250612,
+        0.5700185862760057,
+        0.43833298173243396,
+        0.6867119119490684,
+        0.9264823124409276
+      ],
+      "nZ": [
+        8.327395860388892e-06,
+        1.0449066519376381e-05,
+        8.174055374330718e-06,
+        8.338643537680488e-06,
+        8.236637573142365e-06,
+        7.119179153959809e-06,
+        7.170365426051209e-06,
+        7.696224741353102e-06
+      ],
+      "nG": [
+        2.679102743383281e-05,
+        2.409123560646164e-05,
+        2.3111879498376728e-05,
+        1.5461612575290362e-05,
+        1.4449770185483297e-05,
+        1.6241486382846453e-05,
+        1.0441591737792682e-05,
+        8.306931107056414e-06
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 1.2994283162820355,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 64,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 7,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "complete",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 0,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "FUR": {
+      "date": "2026-12-23",
+      "station": "FUR",
+      "timestamps": [
+        "2026-12-22T19:29:59",
+        "2026-12-22T20:29:59",
+        "2026-12-22T21:29:59",
+        "2026-12-22T22:29:59",
+        "2026-12-22T23:29:59",
+        "2026-12-23T00:29:59",
+        "2026-12-23T01:29:59",
+        "2026-12-23T02:29:59"
+      ],
+      "P": [
+        2.4939041701000395,
+        1.17427130599857,
+        1.795207867370906,
+        1.9381942325826373,
+        1.5227784203458057,
+        1.7007979906784314,
+        3.847777551865007,
+        2.289022089018027
+      ],
+      "nZ": [
+        3.244366849235952e-05,
+        2.813256623957905e-05,
+        3.313494436805e-05,
+        2.395149026969746e-05,
+        2.7157703399463127e-05,
+        1.3896000557046056e-05,
+        2.0555029907777327e-05,
+        1.2490749565220984e-05
+      ],
+      "nG": [
+        1.3009188116100742e-05,
+        2.3957467150792585e-05,
+        1.8457441597878215e-05,
+        1.235763158668684e-05,
+        1.7834310649934164e-05,
+        8.170282792669034e-06,
+        5.342052556498325e-06,
+        5.456806041823485e-06
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 5.263807741476155,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 93,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "complete",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 0,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "GUA": {
+      "date": "2026-12-23",
+      "station": "GUA",
+      "timestamps": [
+        "2026-12-22T10:29:59",
+        "2026-12-22T11:29:59",
+        "2026-12-22T12:29:59",
+        "2026-12-22T13:29:59",
+        "2026-12-22T14:29:59",
+        "2026-12-22T15:29:59",
+        "2026-12-22T16:29:59",
+        "2026-12-22T17:29:59"
+      ],
+      "P": [
+        1.169640552170694,
+        0.6075551504066986,
+        0.8005592563364294,
+        1.1532471174568717,
+        1.2316964502223433,
+        0.8607120593518461,
+        0.8789173472940578,
+        0.7416925454397799
+      ],
+      "nZ": [
+        1.4228523904876088e-05,
+        1.4337847634597073e-05,
+        1.1680033549044127e-05,
+        1.4825178911759825e-05,
+        1.546715247283996e-05,
+        1.2601947530060597e-05,
+        1.187083726416108e-05,
+        1.0531286610146335e-05
+      ],
+      "nG": [
+        1.2164868838097207e-05,
+        2.3599252882638375e-05,
+        1.4589842608896992e-05,
+        1.2855162338885486e-05,
+        1.2557600917050513e-05,
+        1.4641304711764366e-05,
+        1.3506204310004903e-05,
+        1.4198992122675176e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 2.559026147097279,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 91,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "complete",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 0,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "HON": {
+      "date": "2026-12-23",
+      "station": "HON",
+      "timestamps": [
+        "2026-12-23T06:29:59",
+        "2026-12-23T07:29:59",
+        "2026-12-23T08:29:59",
+        "2026-12-23T09:29:59"
+      ],
+      "P": [
+        0.36564932331186123,
+        0.37435453406153996,
+        0.3556682466850621,
+        0.42753660650678854
+      ],
+      "nZ": [
+        1.3774094505925852e-05,
+        1.095824594438274e-05,
+        9.274890008399119e-06,
+        9.752092992449608e-06
+      ],
+      "nG": [
+        3.7670231086898434e-05,
+        2.9272374039368038e-05,
+        2.6077363090025488e-05,
+        2.2809960232714625e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 0.9227933845968426,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 92,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "partial",
+        "expected_hours": 8,
+        "valid_hours": 4,
+        "invalid_samples": 11026,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 4
+      }
+    },
+    "KAK": {
+      "date": "2026-12-23",
+      "station": "KAK",
+      "timestamps": [
+        "2026-12-22T11:29:59",
+        "2026-12-22T12:29:59",
+        "2026-12-22T13:29:59",
+        "2026-12-22T14:29:59",
+        "2026-12-22T15:29:59",
+        "2026-12-22T16:29:59",
+        "2026-12-22T17:29:59",
+        "2026-12-22T18:29:59"
+      ],
+      "P": [
+        1.5760408973794058,
+        1.4094985812966148,
+        3.0632693125452657,
+        3.462850901832599,
+        4.094197779463359,
+        1.0306457301160772,
+        0.7734963095195371,
+        0.4706156858939566
+      ],
+      "nZ": [
+        1.6980037337042475e-05,
+        1.1912270842788012e-05,
+        1.005418263274353e-05,
+        9.092428973335685e-06,
+        7.404004846675048e-06,
+        1.2080280547420648e-06,
+        1.6331755783118403e-06,
+        1.944201015542647e-06
+      ],
+      "nG": [
+        1.077385578335967e-05,
+        8.451424500072764e-06,
+        3.2821739151591363e-06,
+        2.6257061684416786e-06,
+        1.8084140643653803e-06,
+        1.1721079508144955e-06,
+        2.1114200006025876e-06,
+        4.131186175508676e-06
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 7.381787127438168,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 96,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "complete",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 0,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "KNY": {
+      "date": "2026-12-23",
+      "station": "KNY",
+      "timestamps": [
+        "2026-12-22T11:29:59",
+        "2026-12-22T12:29:59",
+        "2026-12-22T13:29:59",
+        "2026-12-22T14:29:59",
+        "2026-12-22T15:29:59",
+        "2026-12-22T16:29:59",
+        "2026-12-22T17:29:59",
+        "2026-12-22T18:29:59"
+      ],
+      "P": [
+        0.36746096566813014,
+        0.49834031667679063,
+        1.258213522666295,
+        0.5591608745204121,
+        1.0209182757106838,
+        0.49754124478593076,
+        0.6699771917122535,
+        0.5084637663826871
+      ],
+      "nZ": [
+        4.191413516559857e-06,
+        3.886012879893423e-06,
+        2.0469489404361287e-06,
+        8.847671480648903e-07,
+        1.1570641462585632e-06,
+        1.0104145732362372e-06,
+        1.9851407632082287e-06,
+        2.773054719211872e-06
+      ],
+      "nG": [
+        1.1406418390423824e-05,
+        7.79790988176014e-06,
+        1.6268692901173209e-06,
+        1.582312333322227e-06,
+        1.1333562869693024e-06,
+        2.0308157038739017e-06,
+        2.9629975285200767e-06,
+        5.4537902256830175e-06
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 1.718647295920215,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 96,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "complete",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 0,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "LYC": {
+      "date": "2026-12-23",
+      "station": "LYC",
+      "timestamps": [
+        "2026-12-22T19:29:59",
+        "2026-12-22T20:29:59",
+        "2026-12-22T21:29:59",
+        "2026-12-22T22:29:59",
+        "2026-12-22T23:29:59",
+        "2026-12-23T00:29:59",
+        "2026-12-23T01:29:59",
+        "2026-12-23T02:29:59"
+      ],
+      "P": [
+        1.4069257186929283,
+        0.40470142336564685,
+        0.2937584952928863,
+        0.2751716747751104,
+        0.381439719476291,
+        0.8367668636299068,
+        0.863935794471477,
+        0.6253938145721126
+      ],
+      "nZ": [
+        3.672759142259797e-05,
+        0.00011433953563717301,
+        4.2029539567565886e-05,
+        6.484390711551933e-05,
+        2.9119831999924444e-05,
+        3.0990944339519125e-05,
+        2.039999348397239e-05,
+        1.9734135939546523e-05
+      ],
+      "nG": [
+        2.6104854673293546e-05,
+        0.0002825281282341018,
+        0.00014307514588015962,
+        0.00023564891687530818,
+        7.634189758713482e-05,
+        3.703653393381277e-05,
+        2.3612858287058623e-05,
+        3.155473476028604e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 12.116292057376466,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 96,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "complete",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 0,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "MMB": {
+      "date": "2026-12-23",
+      "station": "MMB",
+      "timestamps": [
+        "2026-12-22T11:29:59",
+        "2026-12-22T12:29:59",
+        "2026-12-22T13:29:59",
+        "2026-12-22T14:29:59",
+        "2026-12-22T15:29:59",
+        "2026-12-22T16:29:59",
+        "2026-12-22T17:29:59",
+        "2026-12-22T18:29:59"
+      ],
+      "P": [
+        1.0698748806567928,
+        1.6898201064412446,
+        7.0406752060819935,
+        7.792214911253364,
+        8.125888446875509,
+        7.6380065393077725,
+        7.001381917112583,
+        6.513282525869775
+      ],
+      "nZ": [
+        1.7151346106948635e-05,
+        1.9330619933288365e-05,
+        6.85360583110165e-05,
+        0.00012633434180509223,
+        0.00018479486190695128,
+        0.00021446085134281683,
+        0.00020566981872050948,
+        0.00016145151041415095
+      ],
+      "nG": [
+        1.6031170015338128e-05,
+        1.1439454329844959e-05,
+        9.734301939082852e-06,
+        1.6212892386045803e-05,
+        2.274149628253965e-05,
+        2.8078118320418887e-05,
+        2.9375603438774998e-05,
+        2.478804040403436e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 13.964850800011828,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 96,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "complete",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 0,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "NGK": {
+      "date": "2026-12-23",
+      "station": "NGK",
+      "timestamps": [
+        "2026-12-23T00:29:59",
+        "2026-12-23T01:29:59",
+        "2026-12-23T02:29:59"
+      ],
+      "P": [
+        1.089826060126225,
+        0.9031086322142816,
+        0.6570784716108999
+      ],
+      "nZ": [
+        0.00012634152466342512,
+        9.978272333455854e-05,
+        8.624069202993714e-05
+      ],
+      "nG": [
+        0.00011592815522212056,
+        0.00011048806287003022,
+        0.0001312486951802098
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true
+      ],
+      "threshold": 1.78178159027735,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 36,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "partial",
+        "expected_hours": 8,
+        "valid_hours": 3,
+        "invalid_samples": 18000,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 3
+      }
+    },
+    "NUR": {
+      "date": "2026-12-23",
+      "station": "NUR",
+      "timestamps": [
+        "2026-12-22T18:29:59",
+        "2026-12-22T19:29:59",
+        "2026-12-22T20:29:59",
+        "2026-12-22T21:29:59",
+        "2026-12-22T22:29:59",
+        "2026-12-22T23:29:59",
+        "2026-12-23T00:29:59",
+        "2026-12-23T01:29:59"
+      ],
+      "P": [
+        1.0300242542927738,
+        1.8653071433443025,
+        0.15491300930974475,
+        1.461678790144652,
+        0.29932548097657297,
+        0.41509683611018233,
+        2.332585768181582,
+        2.500627632362208
+      ],
+      "nZ": [
+        1.0799522452522784e-05,
+        1.0408256243703633e-05,
+        1.2429658953334632e-05,
+        1.765977755284393e-05,
+        1.1872951256743136e-05,
+        1.0820613030421092e-05,
+        1.1024376157644538e-05,
+        8.139290391147873e-06
+      ],
+      "nG": [
+        1.0484726362038783e-05,
+        5.579915501230917e-06,
+        8.023637916994973e-05,
+        1.2081845663982214e-05,
+        3.966568839380696e-05,
+        2.60676837044089e-05,
+        4.726246857897462e-06,
+        3.254899004478777e-06
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 21.055990805040068,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 93,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "partial",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 28,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "SHU": {
+      "date": "2026-12-23",
+      "station": "SHU",
+      "timestamps": [
+        "2026-12-23T05:29:59",
+        "2026-12-23T06:29:59",
+        "2026-12-23T07:29:59",
+        "2026-12-23T08:29:59",
+        "2026-12-23T09:29:59",
+        "2026-12-23T10:29:59"
+      ],
+      "P": [
+        0.8279223912079974,
+        0.5454886381365197,
+        0.4947766776102865,
+        0.4523069533052443,
+        0.6841829336604106,
+        0.40263375767286336
+      ],
+      "nZ": [
+        2.1978912542312648e-05,
+        2.1684417879743535e-05,
+        1.823599799860113e-05,
+        1.7424419824911236e-05,
+        2.1811655188925837e-05,
+        2.15661599513361e-05
+      ],
+      "nG": [
+        2.6547068633140673e-05,
+        3.975228146606523e-05,
+        3.6857028279260996e-05,
+        3.8523440105401555e-05,
+        3.187985861066786e-05,
+        5.356272180451007e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 1.8599195265928032,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 94,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "partial",
+        "expected_hours": 8,
+        "valid_hours": 6,
+        "invalid_samples": 7371,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 6
+      }
+    },
+    "SIT": {
+      "date": "2026-12-23",
+      "station": "SIT",
+      "timestamps": [
+        "2026-12-23T05:29:59",
+        "2026-12-23T06:29:59",
+        "2026-12-23T07:29:59",
+        "2026-12-23T08:29:59",
+        "2026-12-23T09:29:59",
+        "2026-12-23T10:29:59"
+      ],
+      "P": [
+        1.087671354781114,
+        2.2756226134563717,
+        26.514181226176156,
+        8.697362992192513,
+        29.156602568590696,
+        13.963247267230688
+      ],
+      "nZ": [
+        2.1290185151080704e-05,
+        0.0001468346327873645,
+        0.0007745746381282028,
+        0.00044071004906535917,
+        0.0008854974387850829,
+        0.0008714435944506957
+      ],
+      "nG": [
+        1.9574097504264234e-05,
+        6.45250367609689e-05,
+        2.92135982446821e-05,
+        5.067168628709388e-05,
+        3.0370391636061047e-05,
+        6.240980896297827e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 18.99937075362788,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 94,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "partial",
+        "expected_hours": 8,
+        "valid_hours": 6,
+        "invalid_samples": 7371,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 6
+      }
+    },
+    "SJG": {
+      "date": "2026-12-23",
+      "station": "SJG",
+      "timestamps": [
+        "2026-12-23T00:29:59",
+        "2026-12-23T01:29:59",
+        "2026-12-23T02:29:59",
+        "2026-12-23T03:29:59",
+        "2026-12-23T04:29:59",
+        "2026-12-23T05:29:59",
+        "2026-12-23T06:29:59",
+        "2026-12-23T07:29:59"
+      ],
+      "P": [
+        1.2650914806097477,
+        0.9219085136106068,
+        0.6791959362317126,
+        0.782335107290158,
+        0.7413805390623011,
+        1.0747285235820985,
+        0.6344719528639075,
+        0.5581080477381747
+      ],
+      "nZ": [
+        1.888007371007331e-05,
+        1.6396918911202122e-05,
+        1.1666752168983254e-05,
+        1.511769207028279e-05,
+        1.3440149695146276e-05,
+        1.7835350681028766e-05,
+        1.4726200201280447e-05,
+        1.5922646457085306e-05
+      ],
+      "nG": [
+        1.4923880209021331e-05,
+        1.77858417284644e-05,
+        1.7177299725484603e-05,
+        1.932380629401543e-05,
+        1.8128543962248312e-05,
+        1.659521478185307e-05,
+        2.3210167344369874e-05,
+        2.8529684389276354e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 1.7948267273404142,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 24,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 2,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "complete",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 0,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "SPT": {
+      "date": "2026-12-23",
+      "station": "SPT",
+      "timestamps": [
+        "2026-12-22T19:29:59",
+        "2026-12-22T20:29:59",
+        "2026-12-22T21:29:59",
+        "2026-12-22T22:29:59",
+        "2026-12-22T23:29:59",
+        "2026-12-23T00:29:59",
+        "2026-12-23T01:29:59",
+        "2026-12-23T02:29:59"
+      ],
+      "P": [
+        1.0405825996815439,
+        1.211972703072545,
+        0.8866376994806654,
+        0.49280315649292844,
+        0.8510112993236691,
+        0.7935372924654032,
+        0.5843676260356844,
+        0.9882816355498447
+      ],
+      "nZ": [
+        1.893753544070179e-05,
+        2.7710608714835425e-05,
+        1.6397723166613644e-05,
+        9.08721778229262e-06,
+        1.5920411801424276e-05,
+        1.417072173353681e-05,
+        1.0304819442422437e-05,
+        1.3370955973063411e-05
+      ],
+      "nG": [
+        1.8198973773439387e-05,
+        2.286405349277636e-05,
+        1.849427694786536e-05,
+        1.84398530377981e-05,
+        1.8707638563761525e-05,
+        1.785766323534773e-05,
+        1.763413814062515e-05,
+        1.3529499579969719e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 1.9400321621787153,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 77,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 10,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "complete",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 0,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    },
+    "TUC": {
+      "date": "2026-12-23",
+      "station": "TUC",
+      "timestamps": [
+        "2026-12-23T03:29:59",
+        "2026-12-23T04:29:59",
+        "2026-12-23T05:29:59",
+        "2026-12-23T06:29:59",
+        "2026-12-23T07:29:59",
+        "2026-12-23T08:29:59",
+        "2026-12-23T09:29:59",
+        "2026-12-23T10:29:59"
+      ],
+      "P": [
+        0.6741859041370006,
+        0.6651029686158411,
+        1.0404353045168833,
+        0.59943629769415,
+        0.6835533376789866,
+        0.5097608769460635,
+        0.7046158063913641,
+        0.3352572153865585
+      ],
+      "nZ": [
+        1.7393125495939887e-05,
+        1.9644572111482914e-05,
+        2.2563032543265724e-05,
+        1.676342739285104e-05,
+        1.762113846805252e-05,
+        1.5164271553559228e-05,
+        1.8957542388814067e-05,
+        1.916414501800467e-05
+      ],
+      "nG": [
+        2.579870832245322e-05,
+        2.9536136565990107e-05,
+        2.1686146601631e-05,
+        2.796531917959402e-05,
+        2.577873224624329e-05,
+        2.9747813610976116e-05,
+        2.6904792962144388e-05,
+        5.716251325391465e-05
+      ],
+      "isAnomalous": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "isQuiet": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "threshold": 3.1487372476756983,
+      "nAnomHours": 0,
+      "is_anomalous": false,
+      "analysis_version": 3,
+      "threshold_method": "k_sigma",
+      "baseline_samples": 96,
+      "baseline_source": "historical_and_current",
+      "baseline_window_days": 14,
+      "baseline_historical_nights": 11,
+      "baseline_includes_observation": true,
+      "quiet_policy": "assume_quiet_when_symh_unavailable",
+      "nz_guard_method": "fixed_power",
+      "data_quality": {
+        "status": "partial",
+        "expected_hours": 8,
+        "valid_hours": 8,
+        "invalid_samples": 171,
+        "symh_verified": false,
+        "symh_covered_hours": 0,
+        "assumed_quiet_hours": 8
+      }
+    }
+  },
+  "earthquake_correlations": {},
+  "false_negatives": {},
+  "metadata": {
+    "KAK": {
+      "name": "Kakioka",
+      "country": "Japan",
+      "latitude": 36.232,
+      "longitude": 140.186,
+      "timezone": "Asia/Tokyo"
+    },
+    "HER": {
+      "name": "Hermanus",
+      "country": "South Africa",
+      "latitude": -34.425,
+      "longitude": 19.225,
+      "timezone": "Africa/Johannesburg"
+    },
+    "NGK": {
+      "name": "Niemegk",
+      "country": "Germany",
+      "latitude": 52.073,
+      "longitude": 12.675,
+      "timezone": "Europe/Berlin"
+    },
+    "API": {
+      "name": "Apia",
+      "country": "Samoa",
+      "latitude": -13.806,
+      "longitude": -171.778,
+      "timezone": "Pacific/Apia"
+    },
+    "BOU": {
+      "name": "Boulder",
+      "country": "USA",
+      "latitude": 40.137,
+      "longitude": -105.238,
+      "timezone": "America/Denver"
+    },
+    "FRD": {
+      "name": "Fredericksburg",
+      "country": "USA",
+      "latitude": 38.205,
+      "longitude": -77.373,
+      "timezone": "America/New_York"
+    },
+    "GUA": {
+      "name": "Guam",
+      "country": "USA",
+      "latitude": 13.588,
+      "longitude": 144.867,
+      "timezone": "Pacific/Guam"
+    },
+    "HON": {
+      "name": "Honolulu",
+      "country": "USA",
+      "latitude": 21.316,
+      "longitude": -158.003,
+      "timezone": "Pacific/Honolulu"
+    },
+    "SJG": {
+      "name": "San Juan",
+      "country": "Puerto Rico",
+      "latitude": 18.113,
+      "longitude": -66.151,
+      "timezone": "America/Puerto_Rico"
+    },
+    "SIT": {
+      "name": "Sitka",
+      "country": "USA",
+      "latitude": 57.058,
+      "longitude": -135.331,
+      "timezone": "America/Anchorage"
+    },
+    "TUC": {
+      "name": "Tucson",
+      "country": "USA",
+      "latitude": 32.174,
+      "longitude": -110.734,
+      "timezone": "America/Phoenix"
+    },
+    "ABG": {
+      "name": "Alibag",
+      "country": "India",
+      "latitude": 18.637,
+      "longitude": 72.872,
+      "timezone": "Asia/Kolkata"
+    },
+    "ASP": {
+      "name": "Alice Springs",
+      "country": "Australia",
+      "latitude": -23.796,
+      "longitude": 133.888,
+      "timezone": "Australia/Darwin"
+    },
+    "CAN": {
+      "name": "Canberra",
+      "country": "Australia",
+      "latitude": -35.32,
+      "longitude": 149.004,
+      "timezone": "Australia/Sydney"
+    },
+    "CNB": {
+      "name": "Chambon-la-For\u00eat",
+      "country": "France",
+      "latitude": 48.025,
+      "longitude": 2.267,
+      "timezone": "Europe/Paris"
+    },
+    "CZT": {
+      "name": "Port-aux-Fran\u00e7ais",
+      "country": "France (Kerguelen)",
+      "latitude": -49.352,
+      "longitude": 70.26,
+      "timezone": "Indian/Kerguelen"
+    },
+    "EYR": {
+      "name": "Eyrewell",
+      "country": "New Zealand",
+      "latitude": -43.408,
+      "longitude": 172.349,
+      "timezone": "Pacific/Auckland"
+    },
+    "FUR": {
+      "name": "F\u00fcrstenfeldbruck",
+      "country": "Germany",
+      "latitude": 48.167,
+      "longitude": 11.275,
+      "timezone": "Europe/Berlin"
+    },
+    "GNA": {
+      "name": "Gnangara",
+      "country": "Australia",
+      "latitude": -31.8,
+      "longitude": 115.95,
+      "timezone": "Australia/Perth"
+    },
+    "HAD": {
+      "name": "Hartland",
+      "country": "United Kingdom",
+      "latitude": 51.001,
+      "longitude": -4.481,
+      "timezone": "Europe/London"
+    },
+    "KNY": {
+      "name": "Kanozan",
+      "country": "Japan",
+      "latitude": 35.26,
+      "longitude": 139.951,
+      "timezone": "Asia/Tokyo"
+    },
+    "LRM": {
+      "name": "L'Aquila",
+      "country": "Italy",
+      "latitude": 42.383,
+      "longitude": 13.317,
+      "timezone": "Europe/Rome"
+    },
+    "MBO": {
+      "name": "M'Bour",
+      "country": "Senegal",
+      "latitude": 14.39,
+      "longitude": -16.96,
+      "timezone": "Africa/Dakar"
+    },
+    "MMB": {
+      "name": "Memambetsu",
+      "country": "Japan",
+      "latitude": 43.91,
+      "longitude": 144.189,
+      "timezone": "Asia/Tokyo"
+    },
+    "PPT": {
+      "name": "Pamatai",
+      "country": "French Polynesia",
+      "latitude": -17.567,
+      "longitude": -149.583,
+      "timezone": "Pacific/Tahiti"
+    },
+    "TAM": {
+      "name": "Tamanrasset",
+      "country": "Algeria",
+      "latitude": 22.79,
+      "longitude": 5.53,
+      "timezone": "Africa/Algiers"
+    },
+    "TEO": {
+      "name": "Teoloyucan",
+      "country": "Mexico",
+      "latitude": 19.744,
+      "longitude": -99.183,
+      "timezone": "America/Mexico_City"
+    },
+    "VSS": {
+      "name": "Vassouras",
+      "country": "Brazil",
+      "latitude": -22.404,
+      "longitude": -43.662,
+      "timezone": "America/Sao_Paulo"
+    },
+    "WNG": {
+      "name": "Wingst",
+      "country": "Germany",
+      "latitude": 53.743,
+      "longitude": 9.073,
+      "timezone": "Europe/Berlin"
+    },
+    "YAK": {
+      "name": "Yakutsk",
+      "country": "Russia",
+      "latitude": 62.034,
+      "longitude": 129.675,
+      "timezone": "Asia/Yakutsk"
+    },
+    "AMS": {
+      "name": "Amberley",
+      "country": "New Zealand",
+      "latitude": -43.155,
+      "longitude": 172.728,
+      "timezone": "Pacific/Auckland"
+    },
+    "BEL": {
+      "name": "Belsk",
+      "country": "Poland",
+      "latitude": 51.836,
+      "longitude": 20.789,
+      "timezone": "Europe/Warsaw"
+    },
+    "CLF": {
+      "name": "Chambon-la-For\u00eat",
+      "country": "France",
+      "latitude": 48.025,
+      "longitude": 2.267,
+      "timezone": "Europe/Paris"
+    },
+    "DOU": {
+      "name": "Dourbes",
+      "country": "Belgium",
+      "latitude": 50.095,
+      "longitude": 4.595,
+      "timezone": "Europe/Brussels"
+    },
+    "ESK": {
+      "name": "Eskdalemuir",
+      "country": "United Kingdom",
+      "latitude": 55.317,
+      "longitude": -3.206,
+      "timezone": "Europe/London"
+    },
+    "FCC": {
+      "name": "Fort Churchill",
+      "country": "Canada",
+      "latitude": 58.759,
+      "longitude": -94.088,
+      "timezone": "America/Winnipeg"
+    },
+    "HLP": {
+      "name": "Hel",
+      "country": "Poland",
+      "latitude": 54.608,
+      "longitude": 18.808,
+      "timezone": "Europe/Warsaw"
+    },
+    "IRT": {
+      "name": "Irkutsk",
+      "country": "Russia",
+      "latitude": 52.167,
+      "longitude": 104.45,
+      "timezone": "Asia/Irkutsk"
+    },
+    "KGD": {
+      "name": "Karaganda",
+      "country": "Kazakhstan",
+      "latitude": 49.817,
+      "longitude": 73.083,
+      "timezone": "Asia/Almaty"
+    },
+    "LER": {
+      "name": "Lerwick",
+      "country": "United Kingdom",
+      "latitude": 60.131,
+      "longitude": -1.183,
+      "timezone": "Europe/London"
+    },
+    "LYC": {
+      "name": "Lyon",
+      "country": "France",
+      "latitude": 45.759,
+      "longitude": 4.829,
+      "timezone": "Europe/Paris"
+    },
+    "NUR": {
+      "name": "Nurmij\u00e4rvi",
+      "country": "Finland",
+      "latitude": 60.508,
+      "longitude": 24.655,
+      "timezone": "Europe/Helsinki"
+    },
+    "OUL": {
+      "name": "Oulu",
+      "country": "Finland",
+      "latitude": 64.52,
+      "longitude": 25.505,
+      "timezone": "Europe/Helsinki"
+    },
+    "PAG": {
+      "name": "Pag",
+      "country": "Croatia",
+      "latitude": 44.35,
+      "longitude": 15.05,
+      "timezone": "Europe/Zagreb"
+    },
+    "PHU": {
+      "name": "Phuthuy",
+      "country": "Vietnam",
+      "latitude": 21.033,
+      "longitude": 105.958,
+      "timezone": "Asia/Ho_Chi_Minh"
+    },
+    "PIL": {
+      "name": "Pilar",
+      "country": "Argentina",
+      "latitude": -31.68,
+      "longitude": -63.88,
+      "timezone": "America/Argentina/Cordoba"
+    },
+    "QIX": {
+      "name": "Qixian",
+      "country": "China",
+      "latitude": 37.47,
+      "longitude": 112.33,
+      "timezone": "Asia/Shanghai"
+    },
+    "RAN": {
+      "name": "Ranchi",
+      "country": "India",
+      "latitude": 23.35,
+      "longitude": 85.33,
+      "timezone": "Asia/Kolkata"
+    },
+    "SHU": {
+      "name": "Shumagin",
+      "country": "USA",
+      "latitude": 55.348,
+      "longitude": -160.464,
+      "timezone": "America/Anchorage"
+    },
+    "SOD": {
+      "name": "Sodankyl\u00e4",
+      "country": "Finland",
+      "latitude": 67.365,
+      "longitude": 26.629,
+      "timezone": "Europe/Helsinki"
+    },
+    "SPT": {
+      "name": "San Pablo-Toledo",
+      "country": "Spain",
+      "latitude": 39.544,
+      "longitude": -4.348,
+      "timezone": "Europe/Madrid"
+    },
+    "SUA": {
+      "name": "Sua",
+      "country": "Romania",
+      "latitude": 44.683,
+      "longitude": 26.25,
+      "timezone": "Europe/Bucharest"
+    },
+    "TAN": {
+      "name": "Tananarive",
+      "country": "Madagascar",
+      "latitude": -18.917,
+      "longitude": 47.55,
+      "timezone": "Indian/Antananarivo"
+    },
+    "THL": {
+      "name": "Thule",
+      "country": "Greenland",
+      "latitude": 77.48,
+      "longitude": -69.22,
+      "timezone": "America/Thule"
+    },
+    "TIK": {
+      "name": "Tixie Bay",
+      "country": "Russia",
+      "latitude": 71.587,
+      "longitude": 128.92,
+      "timezone": "Asia/Yakutsk"
+    },
+    "TRW": {
+      "name": "Trewartha",
+      "country": "United Kingdom",
+      "latitude": 50.344,
+      "longitude": -5.131,
+      "timezone": "Europe/London"
+    },
+    "VAL": {
+      "name": "Valentia",
+      "country": "Ireland",
+      "latitude": 51.938,
+      "longitude": -10.248,
+      "timezone": "Europe/Dublin"
+    },
+    "VIC": {
+      "name": "Victoria",
+      "country": "Canada",
+      "latitude": 48.65,
+      "longitude": -123.45,
+      "timezone": "America/Vancouver"
+    },
+    "VLA": {
+      "name": "Vladivostok",
+      "country": "Russia",
+      "latitude": 43.2,
+      "longitude": 131.9,
+      "timezone": "Asia/Vladivostok"
+    },
+    "YSS": {
+      "name": "Yuzhno-Sakhalinsk",
+      "country": "Russia",
+      "latitude": 46.967,
+      "longitude": 142.717,
+      "timezone": "Asia/Sakhalin"
+    }
+  },
+  "station_dates": {
+    "API": "2026-12-24",
+    "ASP": "2026-12-23",
+    "BOU": "2026-12-23",
+    "CNB": "2026-12-23",
+    "EYR": "2026-12-24",
+    "FRD": "2026-12-23",
+    "FUR": "2026-12-23",
+    "GUA": "2026-12-23",
+    "HON": "2026-12-23",
+    "KAK": "2026-12-23",
+    "KNY": "2026-12-23",
+    "LYC": "2026-12-23",
+    "MMB": "2026-12-23",
+    "NGK": "2026-12-23",
+    "NUR": "2026-12-23",
+    "SHU": "2026-12-23",
+    "SIT": "2026-12-23",
+    "SJG": "2026-12-23",
+    "SPT": "2026-12-23",
+    "TUC": "2026-12-23"
+  },
+  "station_quality": {
+    "ABG": "missing",
+    "AMS": "missing",
+    "API": "partial",
+    "ASP": "complete",
+    "BEL": "missing",
+    "BOU": "partial",
+    "CLF": "missing",
+    "CNB": "complete",
+    "CZT": "missing",
+    "DOU": "missing",
+    "ESK": "missing",
+    "EYR": "partial",
+    "FCC": "missing",
+    "FRD": "complete",
+    "FUR": "complete",
+    "GNA": "missing",
+    "GUA": "complete",
+    "HAD": "missing",
+    "HER": "missing",
+    "HLP": "missing",
+    "HON": "partial",
+    "IRT": "missing",
+    "KAK": "complete",
+    "KNY": "complete",
+    "LER": "missing",
+    "LRM": "missing",
+    "LYC": "complete",
+    "MBO": "missing",
+    "MMB": "complete",
+    "NGK": "partial",
+    "NUR": "partial",
+    "PAG": "missing",
+    "PHU": "missing",
+    "PIL": "missing",
+    "PPT": "missing",
+    "SHU": "partial",
+    "SIT": "partial",
+    "SJG": "complete",
+    "SOD": "missing",
+    "SPT": "complete",
+    "SUA": "missing",
+    "TAM": "missing",
+    "TAN": "missing",
+    "THL": "missing",
+    "TIK": "missing",
+    "TUC": "partial",
+    "VAL": "missing",
+    "VIC": "missing",
+    "VSS": "missing",
+    "WNG": "missing",
+    "YAK": "missing"
+  },
+  "is_hybrid_aggregation": true
+}
