@@ -1,3 +1,6 @@
 time,latitude,longitude,depth,magnitude,place,type,id
-2026-12-23 14:38:22.906,-31.2604,58.4561,10,5,Southwest Indian Ridge,earthquake,
-2026-12-23 13:06:54.991,86.0119,29.3635,10,5,north of Svalbard,earthquake,
+2026-12-23 22:20:50.416,-14.7592,167.0599,76.413,5.0,"31 km N of Port-Olry, Vanuatu",earthquake,
+2026-12-23 20:12:15.246,-5.4651,152.2608,10.0,5.1,"124 km S of Kokopo, Papua New Guinea",earthquake,
+2026-12-23 16:21:55.041,-57.7781,-25.2217,35.0,5.3,South Sandwich Islands region,earthquake,
+2026-12-23 14:38:22.906,-31.2604,58.4561,10.0,5.0,Southwest Indian Ridge,earthquake,
+2026-12-23 13:06:54.991,86.0119,29.3635,10.0,5.0,north of Svalbard,earthquake,
