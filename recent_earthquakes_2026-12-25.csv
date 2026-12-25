@@ -1,1 +1,3 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-25 11:45:56.417,-56.0527,-27.7758,114.591,5.0,South Sandwich Islands region,earthquake,
+2026-12-25 09:16:36.739,-8.9773,158.1527,10.0,5.1,"173 km ESE of Gizo, Solomon Islands",earthquake,

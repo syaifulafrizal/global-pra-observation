@@ -1,4 +1,7 @@
 time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-24 17:35:11.036,-31.2808,58.4175,10.0,5.0,Southwest Indian Ridge,earthquake,
+2026-12-24 16:59:57.192,-5.5214,152.1982,10.0,5.1,"130 km S of Kokopo, Papua New Guinea",earthquake,
+2026-12-24 16:23:53.844,32.3667,76.39,10.0,5.0,"17 km NNE of Dharamsala, India",earthquake,
 2026-12-24 14:37:12.397,5.6923,126.344,114.925,5.3,"76 km SSE of Pondaguitan, Philippines",earthquake,
 2026-12-24 14:22:39.831,-2.1893,98.8987,10.0,5.2,"78 km WSW of Tuapejat, Indonesia",earthquake,
 2026-12-24 12:47:37.365,-25.8638,179.2782,530.803,5.0,south of the Fiji Islands,earthquake,
