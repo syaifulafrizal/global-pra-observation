@@ -1,1 +1,3 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-26 14:57:32.650,-26.248,-70.8028,34.676,5.0,"77 km WNW of Diego de Almagro, Chile",earthquake,
+2026-12-26 08:58:07.116,29.0843,105.6369,10.0,5.1,"0 km WNW of Yunjin, China",earthquake,
