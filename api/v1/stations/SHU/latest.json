@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "station": "SHU",
-  "observation_date": "2026-12-23",
+  "observation_date": "2026-12-26",
   "metadata": {
     "name": "Shumagin",
     "country": "USA",
@@ -10,41 +10,46 @@
     "timezone": "America/Anchorage"
   },
   "observation": {
-    "date": "2026-12-23",
+    "date": "2026-12-26",
     "station": "SHU",
     "timestamps": [
-      "2026-12-23T05:29:59",
-      "2026-12-23T06:29:59",
-      "2026-12-23T07:29:59",
-      "2026-12-23T08:29:59",
-      "2026-12-23T09:29:59",
-      "2026-12-23T10:29:59"
+      "2026-12-26T05:29:59",
+      "2026-12-26T06:29:59",
+      "2026-12-26T07:29:59",
+      "2026-12-26T08:29:59",
+      "2026-12-26T09:29:59",
+      "2026-12-26T10:29:59",
+      "2026-12-26T11:29:59"
     ],
     "P": [
-      0.8279223912079974,
-      0.5454886381365197,
-      0.4947766776102865,
-      0.4523069533052443,
-      0.6841829336604106,
-      0.40263375767286336
+      0.7349629084245164,
+      0.4407467516935847,
+      0.9133133424993343,
+      0.0885842077878164,
+      0.10493670220115117,
+      0.4637701147154858,
+      0.4925942874970843
     ],
     "nZ": [
-      2.1978912542312648e-05,
-      2.1684417879743535e-05,
-      1.823599799860113e-05,
-      1.7424419824911236e-05,
-      2.1811655188925837e-05,
-      2.15661599513361e-05
+      2.0430927150479284e-05,
+      1.889092647493647e-05,
+      2.222381935774014e-05,
+      1.4952626275013076e-05,
+      2.729102107293268e-05,
+      1.8214575062044298e-05,
+      1.8829225912951505e-05
     ],
     "nG": [
-      2.6547068633140673e-05,
-      3.975228146606523e-05,
-      3.6857028279260996e-05,
-      3.8523440105401555e-05,
-      3.187985861066786e-05,
-      5.356272180451007e-05
+      2.779858264449766e-05,
+      4.2861181398041914e-05,
+      2.433318153102131e-05,
+      0.00016879561999164387,
+      0.00026007126677774796,
+      3.927500820793206e-05,
+      3.8224612811944065e-05
     ],
     "isAnomalous": [
+      false,
       false,
       false,
       false,
@@ -58,28 +63,29 @@
       true,
       true,
       true,
+      true,
       true
     ],
-    "threshold": 1.8599195265928032,
+    "threshold": 1.787058532362881,
     "nAnomHours": 0,
     "is_anomalous": false,
     "analysis_version": 3,
     "threshold_method": "k_sigma",
-    "baseline_samples": 94,
+    "baseline_samples": 77,
     "baseline_source": "historical_and_current",
     "baseline_window_days": 14,
-    "baseline_historical_nights": 11,
+    "baseline_historical_nights": 9,
     "baseline_includes_observation": true,
     "quiet_policy": "assume_quiet_when_symh_unavailable",
     "nz_guard_method": "fixed_power",
     "data_quality": {
       "status": "partial",
       "expected_hours": 8,
-      "valid_hours": 6,
-      "invalid_samples": 7371,
+      "valid_hours": 7,
+      "invalid_samples": 1009,
       "symh_verified": false,
       "symh_covered_hours": 0,
-      "assumed_quiet_hours": 6
+      "assumed_quiet_hours": 7
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "station": "SIT",
-  "observation_date": "2026-12-23",
+  "observation_date": "2026-12-26",
   "metadata": {
     "name": "Sitka",
     "country": "USA",
@@ -10,41 +10,46 @@
     "timezone": "America/Anchorage"
   },
   "observation": {
-    "date": "2026-12-23",
+    "date": "2026-12-26",
     "station": "SIT",
     "timestamps": [
-      "2026-12-23T05:29:59",
-      "2026-12-23T06:29:59",
-      "2026-12-23T07:29:59",
-      "2026-12-23T08:29:59",
-      "2026-12-23T09:29:59",
-      "2026-12-23T10:29:59"
+      "2026-12-26T05:29:59",
+      "2026-12-26T06:29:59",
+      "2026-12-26T07:29:59",
+      "2026-12-26T08:29:59",
+      "2026-12-26T09:29:59",
+      "2026-12-26T10:29:59",
+      "2026-12-26T11:29:59"
     ],
     "P": [
-      1.087671354781114,
-      2.2756226134563717,
-      26.514181226176156,
-      8.697362992192513,
-      29.156602568590696,
-      13.963247267230688
+      0.316018018315233,
+      0.40346870895993,
+      1.1901002090058916,
+      0.7742549354871137,
+      5.116999263875009,
+      4.736591402113153,
+      3.60010980519168
     ],
     "nZ": [
-      2.1290185151080704e-05,
-      0.0001468346327873645,
-      0.0007745746381282028,
-      0.00044071004906535917,
-      0.0008854974387850829,
-      0.0008714435944506957
+      1.103516596245659e-05,
+      2.854012261331732e-05,
+      1.2708637808825726e-05,
+      4.9640974095329794e-05,
+      9.324666397386394e-05,
+      8.270138168212084e-05,
+      6.380457542669363e-05
     ],
     "nG": [
-      1.9574097504264234e-05,
-      6.45250367609689e-05,
-      2.92135982446821e-05,
-      5.067168628709388e-05,
-      3.0370391636061047e-05,
-      6.240980896297827e-05
+      3.4919420168785556e-05,
+      7.073689230297101e-05,
+      1.0678628331173422e-05,
+      6.4114507793352e-05,
+      1.8222919169085432e-05,
+      1.7460104674687574e-05,
+      1.772295259846845e-05
     ],
     "isAnomalous": [
+      false,
       false,
       false,
       false,
@@ -58,28 +63,29 @@
       true,
       true,
       true,
+      true,
       true
     ],
-    "threshold": 18.99937075362788,
+    "threshold": 21.078435093070237,
     "nAnomHours": 0,
     "is_anomalous": false,
     "analysis_version": 3,
     "threshold_method": "k_sigma",
-    "baseline_samples": 94,
+    "baseline_samples": 77,
     "baseline_source": "historical_and_current",
     "baseline_window_days": 14,
-    "baseline_historical_nights": 11,
+    "baseline_historical_nights": 9,
     "baseline_includes_observation": true,
     "quiet_policy": "assume_quiet_when_symh_unavailable",
     "nz_guard_method": "fixed_power",
     "data_quality": {
       "status": "partial",
       "expected_hours": 8,
-      "valid_hours": 6,
-      "invalid_samples": 7371,
+      "valid_hours": 7,
+      "invalid_samples": 1009,
       "symh_verified": false,
       "symh_covered_hours": 0,
-      "assumed_quiet_hours": 6
+      "assumed_quiet_hours": 7
     }
   }
 }
