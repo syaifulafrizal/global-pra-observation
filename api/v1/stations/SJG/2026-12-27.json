@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "SJG",
+  "observation_date": "2026-12-27",
+  "metadata": {
+    "name": "San Juan",
+    "country": "Puerto Rico",
+    "latitude": 18.113,
+    "longitude": -66.151,
+    "timezone": "America/Puerto_Rico"
+  },
+  "observation": {
+    "date": "2026-12-27",
+    "station": "SJG",
+    "timestamps": [
+      "2026-12-27T00:29:59",
+      "2026-12-27T01:29:59",
+      "2026-12-27T02:29:59",
+      "2026-12-27T03:29:59",
+      "2026-12-27T04:29:59",
+      "2026-12-27T05:29:59",
+      "2026-12-27T06:29:59",
+      "2026-12-27T07:29:59"
+    ],
+    "P": [
+      0.9971342149083603,
+      0.7899589554209211,
+      0.8032674241179878,
+      0.8827453094396176,
+      0.7547554378277997,
+      0.6513712983735519,
+      0.5347999571650578,
+      0.7110530420465666
+    ],
+    "nZ": [
+      1.6193142934001344e-05,
+      1.3854759258877229e-05,
+      1.3739043527198498e-05,
+      1.4146438759871991e-05,
+      1.5420554500182585e-05,
+      1.1310225929350371e-05,
+      1.1770471458459785e-05,
+      1.1613278406171168e-05
+    ],
+    "nG": [
+      1.6239682373640687e-05,
+      1.7538581167796078e-05,
+      1.7103947097424482e-05,
+      1.6025504308657727e-05,
+      2.0431193638780833e-05,
+      1.7363715529977377e-05,
+      2.2009110697866064e-05,
+      1.6332506464982704e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 4.379808385387537,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 40,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 4,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}
