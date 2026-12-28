@@ -1,4 +1,9 @@
 time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-27 22:11:38.834,36.5095,71.2612,223.919,5.0,"31 km SW of Ashkāsham, Afghanistan",earthquake,
+2026-12-27 22:04:06.382,35.644,26.53,10.0,5.3,"43 km NW of Fry, Greece",earthquake,
+2026-12-27 21:43:33.640,-3.5039,148.8987,10.0,5.7,"234 km WSW of Kavieng, Papua New Guinea",earthquake,
+2026-12-27 21:40:07.858,12.5296,143.6892,35.0,5.1,"133 km SW of Merizo Village, Guam",earthquake,
+2026-12-27 21:29:19.461,-3.3242,148.7332,10.0,5.8,"216 km SE of Lorengau, Papua New Guinea",earthquake,
 2026-12-27 11:47:22.498,57.7208,-32.7721,10.0,5.0,Reykjanes Ridge,earthquake,
 2026-12-27 08:41:30.972,-60.0381,-27.9694,149.949,5.0,South Sandwich Islands region,earthquake,
 2026-12-27 04:03:08.377,-3.1129,127.2231,10.0,5.4,"124 km WNW of Ambon, Indonesia",earthquake,
