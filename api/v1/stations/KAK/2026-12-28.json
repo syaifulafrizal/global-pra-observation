@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "KAK",
+  "observation_date": "2026-12-28",
+  "metadata": {
+    "name": "Kakioka",
+    "country": "Japan",
+    "latitude": 36.232,
+    "longitude": 140.186,
+    "timezone": "Asia/Tokyo"
+  },
+  "observation": {
+    "date": "2026-12-28",
+    "station": "KAK",
+    "timestamps": [
+      "2026-12-27T11:29:59",
+      "2026-12-27T12:29:59",
+      "2026-12-27T13:29:59",
+      "2026-12-27T14:29:59",
+      "2026-12-27T15:29:59",
+      "2026-12-27T16:29:59",
+      "2026-12-27T17:29:59",
+      "2026-12-27T18:29:59"
+    ],
+    "P": [
+      1.0576055385862109,
+      0.6437875995983995,
+      3.264910279620177,
+      1.1603247342618883,
+      0.8528456078660661,
+      0.7581148744230711,
+      0.6649409115599296,
+      0.638998615718422
+    ],
+    "nZ": [
+      1.5522995168949347e-05,
+      1.887152197937114e-05,
+      1.6052951572588204e-05,
+      9.62253371841644e-06,
+      1.2629476320581451e-05,
+      1.5876194686269488e-05,
+      1.754480299155524e-06,
+      2.205019059254004e-06
+    ],
+    "nG": [
+      1.4677490427764046e-05,
+      2.9313273494462095e-05,
+      4.916812468873026e-06,
+      8.292966127743175e-06,
+      1.4808631485107946e-05,
+      2.09416741735233e-05,
+      2.6385506872175612e-06,
+      3.4507415274678106e-06
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 8.190430473454567,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 96,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 11,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}

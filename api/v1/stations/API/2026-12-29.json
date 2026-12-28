@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "API",
+  "observation_date": "2026-12-29",
+  "metadata": {
+    "name": "Apia",
+    "country": "Samoa",
+    "latitude": -13.806,
+    "longitude": -171.778,
+    "timezone": "Pacific/Apia"
+  },
+  "observation": {
+    "date": "2026-12-29",
+    "station": "API",
+    "timestamps": [
+      "2026-12-28T07:29:59",
+      "2026-12-28T08:29:59",
+      "2026-12-28T09:29:59",
+      "2026-12-28T10:29:59",
+      "2026-12-28T11:29:59",
+      "2026-12-28T12:29:59",
+      "2026-12-28T13:29:59",
+      "2026-12-28T14:29:59"
+    ],
+    "P": [
+      5.207663031849952,
+      5.726592573582516,
+      6.345649560463023,
+      8.32314394377587,
+      7.727632184276718,
+      7.326483718783513,
+      1.525285822686594,
+      8.740020697568903
+    ],
+    "nZ": [
+      0.00011880904139422883,
+      0.0001590347363040903,
+      0.00020301670806386197,
+      0.0001736007591156788,
+      0.0001864253240436871,
+      0.00015794354003079335,
+      0.00017088949728202288,
+      0.0002610401387957761
+    ],
+    "nG": [
+      2.2814272096254184e-05,
+      2.7771267863150825e-05,
+      3.19930538441282e-05,
+      2.0857594232225092e-05,
+      2.4124507947337808e-05,
+      2.155789135596663e-05,
+      0.00011203768811082444,
+      2.9867222038545767e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 20.154255272063832,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 96,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 11,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "partial",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 1,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}

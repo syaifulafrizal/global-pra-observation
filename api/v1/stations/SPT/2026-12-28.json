@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "SPT",
+  "observation_date": "2026-12-28",
+  "metadata": {
+    "name": "San Pablo-Toledo",
+    "country": "Spain",
+    "latitude": 39.544,
+    "longitude": -4.348,
+    "timezone": "Europe/Madrid"
+  },
+  "observation": {
+    "date": "2026-12-28",
+    "station": "SPT",
+    "timestamps": [
+      "2026-12-27T19:29:59",
+      "2026-12-27T20:29:59",
+      "2026-12-27T21:29:59",
+      "2026-12-27T22:29:59",
+      "2026-12-27T23:29:59",
+      "2026-12-28T00:29:59",
+      "2026-12-28T01:29:59",
+      "2026-12-28T02:29:59"
+    ],
+    "P": [
+      0.7159881894886455,
+      0.8021106493338067,
+      0.35248969302792404,
+      0.6082114337761364,
+      0.28898355738718406,
+      0.606491815919875,
+      0.2627512613628584,
+      0.42875669567621394
+    ],
+    "nZ": [
+      1.5901904284986348e-05,
+      1.2863121034659548e-05,
+      9.936032914353278e-06,
+      1.1600481657811059e-05,
+      8.687347295136077e-06,
+      9.26398529296902e-06,
+      1.0824507463847107e-05,
+      9.523095388763337e-06
+    ],
+    "nG": [
+      2.2209729878845338e-05,
+      1.6036591766164703e-05,
+      2.8188151627929022e-05,
+      1.90731068401467e-05,
+      3.0061735600744412e-05,
+      1.5274707835782084e-05,
+      4.119678591722727e-05,
+      2.221095433563779e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 1.9915760962216553,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 93,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 11,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}

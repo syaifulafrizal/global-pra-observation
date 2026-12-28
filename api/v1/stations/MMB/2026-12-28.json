@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "MMB",
+  "observation_date": "2026-12-28",
+  "metadata": {
+    "name": "Memambetsu",
+    "country": "Japan",
+    "latitude": 43.91,
+    "longitude": 144.189,
+    "timezone": "Asia/Tokyo"
+  },
+  "observation": {
+    "date": "2026-12-28",
+    "station": "MMB",
+    "timestamps": [
+      "2026-12-27T11:29:59",
+      "2026-12-27T12:29:59",
+      "2026-12-27T13:29:59",
+      "2026-12-27T14:29:59",
+      "2026-12-27T15:29:59",
+      "2026-12-27T16:29:59",
+      "2026-12-27T17:29:59",
+      "2026-12-27T18:29:59"
+    ],
+    "P": [
+      3.2782679378628994,
+      2.121482263151116,
+      5.359246053091028,
+      5.69260953771124,
+      4.516350927123896,
+      3.4340662167731044,
+      5.909436622189306,
+      4.6238187184720605
+    ],
+    "nZ": [
+      0.00012245109579874026,
+      0.00017104351858793256,
+      0.00020508807567531448,
+      0.0002196919358419565,
+      0.00019415625324764317,
+      0.0001532547736093771,
+      8.950300619335822e-05,
+      4.2859239592907564e-05
+    ],
+    "nG": [
+      3.735237574222382e-05,
+      8.062453387372436e-05,
+      3.826808354078588e-05,
+      3.859248282998967e-05,
+      4.298962954397474e-05,
+      4.462778640109809e-05,
+      1.5145776478469023e-05,
+      9.269230089338448e-06
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 13.818588248619005,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 96,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 11,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}
