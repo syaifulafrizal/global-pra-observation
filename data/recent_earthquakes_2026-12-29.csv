@@ -1,1 +1,3 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-29 13:17:41.976,-21.3759,-174.4942,10,5.3,"48 km E of ‘Ohonua, Tonga",earthquake,
+2026-12-29 04:46:17.367,-14.2084,-13.7961,10,5.0,southern Mid-Atlantic Ridge,earthquake,
