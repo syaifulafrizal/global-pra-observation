@@ -1,4 +1,6 @@
 time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-28 19:48:14.766,12.8949,-90.1782,26.168,5.3,"86 km SSW of Acajutla, El Salvador",earthquake,
+2026-12-28 18:45:33.494,0.5208,126.9013,64.499,5.1,"61 km WSW of Ternate, Indonesia",earthquake,
 2026-12-28 11:26:32.865,35.4687,26.6019,10.0,5.0,"29 km W of Fry, Greece",earthquake,
 2026-12-28 10:27:14.919,35.572,26.5551,10.0,5.0,"37 km WNW of Fry, Greece",earthquake,
 2026-12-28 07:08:44.591,-17.9939,-177.8961,618.708,5.6,"295 km E of Levuka, Fiji",earthquake,
