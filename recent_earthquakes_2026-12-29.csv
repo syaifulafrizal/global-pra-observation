@@ -1,3 +1,4 @@
 time,latitude,longitude,depth,magnitude,place,type,id
-2026-12-29 13:17:41.976,-21.3759,-174.4942,10,5.3,"48 km E of ‘Ohonua, Tonga",earthquake,
-2026-12-29 04:46:17.367,-14.2084,-13.7961,10,5.0,southern Mid-Atlantic Ridge,earthquake,
+2026-12-29 17:01:53.715,-10.6589,164.8563,77.242,5.0,"103 km W of Lata, Solomon Islands",earthquake,
+2026-12-29 13:17:42.426,-21.4256,-174.4985,15.225,5.3,"48 km E of ‘Ohonua, Tonga",earthquake,
+2026-12-29 04:46:17.367,-14.2084,-13.7961,10.0,5.0,southern Mid-Atlantic Ridge,earthquake,
