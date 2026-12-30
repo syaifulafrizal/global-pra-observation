@@ -1,1 +1,5 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-30 13:08:41.538,-23.9806,-66.7402,186.875,6.0,"50 km WNW of San Antonio de los Cobres, Argentina",earthquake,
+2026-12-30 04:22:47.732,-11.523,165.6935,10.0,5.1,"88 km S of Lata, Solomon Islands",earthquake,
+2026-12-30 03:48:10.847,-40.9735,-86.1878,10.0,5.0,West Chile Rise,earthquake,
+2026-12-30 02:14:09.215,40.7188,140.8193,10.321,5.1,"13 km SSE of Aomori, Japan",earthquake,

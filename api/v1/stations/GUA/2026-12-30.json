@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "GUA",
+  "observation_date": "2026-12-30",
+  "metadata": {
+    "name": "Guam",
+    "country": "USA",
+    "latitude": 13.588,
+    "longitude": 144.867,
+    "timezone": "Pacific/Guam"
+  },
+  "observation": {
+    "date": "2026-12-30",
+    "station": "GUA",
+    "timestamps": [
+      "2026-12-29T10:29:59",
+      "2026-12-29T11:29:59",
+      "2026-12-29T12:29:59",
+      "2026-12-29T13:29:59",
+      "2026-12-29T14:29:59",
+      "2026-12-29T15:29:59",
+      "2026-12-29T16:29:59",
+      "2026-12-29T17:29:59"
+    ],
+    "P": [
+      0.7640939542444876,
+      0.8523862116587018,
+      0.5754238583293663,
+      0.6708396993707256,
+      0.2825865990448972,
+      0.39637490975861933,
+      1.0414131526021897,
+      0.8212431791054096
+    ],
+    "nZ": [
+      1.1826527544111202e-05,
+      1.3720447855150278e-05,
+      1.544566291560615e-05,
+      1.2216728267974127e-05,
+      2.3214609306930975e-05,
+      2.6008809071541018e-05,
+      1.5292144266326016e-05,
+      1.43368116405105e-05
+    ],
+    "nG": [
+      1.5477844679199047e-05,
+      1.6096515484982987e-05,
+      2.6842235844112707e-05,
+      1.8211099133569323e-05,
+      8.215042534003055e-05,
+      6.561668872376311e-05,
+      1.4684032200011473e-05,
+      1.7457449882418224e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 2.594707452317294,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 83,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 10,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}

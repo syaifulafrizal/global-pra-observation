@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "station": "SPT",
+  "observation_date": "2026-12-30",
+  "metadata": {
+    "name": "San Pablo-Toledo",
+    "country": "Spain",
+    "latitude": 39.544,
+    "longitude": -4.348,
+    "timezone": "Europe/Madrid"
+  },
+  "observation": {
+    "date": "2026-12-30",
+    "station": "SPT",
+    "timestamps": [
+      "2026-12-29T19:29:59",
+      "2026-12-29T20:29:59",
+      "2026-12-29T21:29:59",
+      "2026-12-29T22:29:59",
+      "2026-12-30T00:29:59",
+      "2026-12-30T01:29:59",
+      "2026-12-30T02:29:59"
+    ],
+    "P": [
+      0.8003226143423297,
+      0.10899047962566234,
+      0.05252651047334516,
+      0.39038763212358446,
+      0.7304614778711557,
+      0.0735187130301905,
+      0.1946835603971815
+    ],
+    "nZ": [
+      2.3706800885736425e-05,
+      1.6566891777850865e-05,
+      2.2164141489363425e-05,
+      1.6212422309060636e-05,
+      1.5752693129618755e-05,
+      2.4258295251415687e-05,
+      1.8457145981895e-05
+    ],
+    "nG": [
+      2.96215556837884e-05,
+      0.00015200310921423003,
+      0.00042196104956583266,
+      4.1529036718889426e-05,
+      2.156539887021576e-05,
+      0.00032996082563977965,
+      9.480587854588163e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 2.091753633584504,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 100,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 12,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "partial",
+      "expected_hours": 8,
+      "valid_hours": 7,
+      "invalid_samples": 727,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 7
+    }
+  }
+}

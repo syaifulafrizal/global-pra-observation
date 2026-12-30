@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "station": "NGK",
+  "observation_date": "2026-12-30",
+  "metadata": {
+    "name": "Niemegk",
+    "country": "Germany",
+    "latitude": 52.073,
+    "longitude": 12.675,
+    "timezone": "Europe/Berlin"
+  },
+  "observation": {
+    "date": "2026-12-30",
+    "station": "NGK",
+    "timestamps": [
+      "2026-12-30T00:29:59",
+      "2026-12-30T01:29:59",
+      "2026-12-30T02:29:59"
+    ],
+    "P": [
+      0.5218773879625411,
+      0.42605797149692765,
+      0.4287483919740157
+    ],
+    "nZ": [
+      0.00012018306787661795,
+      0.00010771513093688435,
+      0.00012258565238569614
+    ],
+    "nG": [
+      0.0002302898547603759,
+      0.00025281801572315165,
+      0.00028591513036654246
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true
+    ],
+    "threshold": 1.8577459771086673,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 39,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 12,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "partial",
+      "expected_hours": 8,
+      "valid_hours": 3,
+      "invalid_samples": 18000,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 3
+    }
+  }
+}
