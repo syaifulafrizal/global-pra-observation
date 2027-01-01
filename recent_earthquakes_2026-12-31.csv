@@ -1,1 +1,3 @@
-time,latitude,longitude,magnitude,place,depth,type,id
+time,latitude,longitude,depth,magnitude,place,type,id
+2026-12-31 11:37:04.620,-2.1748,138.0829,25.572,5.1,"248 km ESE of Biak, Indonesia",earthquake,
+2026-12-31 02:17:00.127,-9.4194,111.8264,67.0,6.0,"144 km S of Boyolangu, Indonesia",earthquake,
