@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "BOU",
+  "observation_date": "2027-01-01",
+  "metadata": {
+    "name": "Boulder",
+    "country": "USA",
+    "latitude": 40.137,
+    "longitude": -105.238,
+    "timezone": "America/Denver"
+  },
+  "observation": {
+    "date": "2027-01-01",
+    "station": "BOU",
+    "timestamps": [
+      "2027-01-01T03:29:59",
+      "2027-01-01T04:29:59",
+      "2027-01-01T05:29:59",
+      "2027-01-01T06:29:59",
+      "2027-01-01T07:29:59",
+      "2027-01-01T08:29:59",
+      "2027-01-01T09:29:59",
+      "2027-01-01T10:29:59"
+    ],
+    "P": [
+      0.6659710475655114,
+      0.8060827424394329,
+      0.16347373059421466,
+      0.17334735892905356,
+      1.3841456550564193,
+      0.1696515360139557,
+      1.3799904775873046,
+      1.153201018566546
+    ],
+    "nZ": [
+      1.726704865070821e-05,
+      1.4372162793658649e-05,
+      1.9304632113654253e-05,
+      2.3807979527770348e-05,
+      2.2315638233537505e-05,
+      1.6583437312682615e-05,
+      1.8210851806499336e-05,
+      2.0818094738756675e-05
+    ],
+    "nG": [
+      2.5927626604532917e-05,
+      1.7829637129017854e-05,
+      0.00011809011786470751,
+      0.00013734261470643068,
+      1.612231931806909e-05,
+      9.774999803903011e-05,
+      1.3196360483833288e-05,
+      1.8052442205292206e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 3.4490781320951185,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 88,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 10,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}

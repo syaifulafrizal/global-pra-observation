@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "station": "SPT",
+  "observation_date": "2027-01-01",
+  "metadata": {
+    "name": "San Pablo-Toledo",
+    "country": "Spain",
+    "latitude": 39.544,
+    "longitude": -4.348,
+    "timezone": "Europe/Madrid"
+  },
+  "observation": {
+    "date": "2027-01-01",
+    "station": "SPT",
+    "timestamps": [
+      "2026-12-31T19:29:59",
+      "2026-12-31T20:29:59",
+      "2026-12-31T21:29:59",
+      "2026-12-31T22:29:59",
+      "2026-12-31T23:29:59"
+    ],
+    "P": [
+      0.6588625522690024,
+      1.3352075904229372,
+      0.3261736374329155,
+      0.18861864289839098,
+      0.08420836693492968
+    ],
+    "nZ": [
+      1.9401828028326538e-05,
+      2.768350665040481e-05,
+      6.367377611624851e-06,
+      8.75944705547944e-06,
+      8.1534490790865e-06
+    ],
+    "nG": [
+      2.944745905122424e-05,
+      2.0733485076755628e-05,
+      1.9521435459156125e-05,
+      4.643998557554123e-05,
+      9.682469065558431e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 2.122250542851598,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 98,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 12,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "partial",
+      "expected_hours": 8,
+      "valid_hours": 5,
+      "invalid_samples": 10801,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 5
+    }
+  }
+}
