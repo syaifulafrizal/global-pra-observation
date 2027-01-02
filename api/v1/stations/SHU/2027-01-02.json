@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "station": "SHU",
+  "observation_date": "2027-01-02",
+  "metadata": {
+    "name": "Shumagin",
+    "country": "USA",
+    "latitude": 55.348,
+    "longitude": -160.464,
+    "timezone": "America/Anchorage"
+  },
+  "observation": {
+    "date": "2027-01-02",
+    "station": "SHU",
+    "timestamps": [
+      "2027-01-02T05:29:59",
+      "2027-01-02T06:29:59",
+      "2027-01-02T07:29:59",
+      "2027-01-02T08:29:59",
+      "2027-01-02T09:29:59",
+      "2027-01-02T10:29:59",
+      "2027-01-02T11:29:59",
+      "2027-01-02T12:29:59"
+    ],
+    "P": [
+      0.6747453378120108,
+      0.3722586826654951,
+      0.7933643876391989,
+      0.5143927152928488,
+      0.25224038189590603,
+      0.13325487049175522,
+      0.25635454503082633,
+      0.6588620542962546
+    ],
+    "nZ": [
+      2.9051109410585457e-05,
+      2.7660523834568285e-05,
+      2.6631301629035228e-05,
+      2.2335817044735148e-05,
+      2.3543291932340076e-05,
+      2.4131721541973962e-05,
+      3.10947658952953e-05,
+      3.324714326576539e-05
+    ],
+    "nG": [
+      4.305492425451825e-05,
+      7.430457668981634e-05,
+      3.3567553628518096e-05,
+      4.342172114941237e-05,
+      9.333672806622955e-05,
+      0.00018109448047129388,
+      0.00012129594149210888,
+      5.046146313779963e-05
+    ],
+    "isAnomalous": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "isQuiet": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "threshold": 1.7562576120241655,
+    "nAnomHours": 0,
+    "is_anomalous": false,
+    "analysis_version": 3,
+    "threshold_method": "k_sigma",
+    "baseline_samples": 85,
+    "baseline_source": "historical_and_current",
+    "baseline_window_days": 14,
+    "baseline_historical_nights": 10,
+    "baseline_includes_observation": true,
+    "quiet_policy": "assume_quiet_when_symh_unavailable",
+    "nz_guard_method": "fixed_power",
+    "data_quality": {
+      "status": "complete",
+      "expected_hours": 8,
+      "valid_hours": 8,
+      "invalid_samples": 0,
+      "symh_verified": false,
+      "symh_covered_hours": 0,
+      "assumed_quiet_hours": 8
+    }
+  }
+}
